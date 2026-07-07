@@ -58,13 +58,16 @@ const COLOR_MAP: Record<string, { text: string; bg: string; icon: string }> = {
 };
 
 export function CommandCenter() {
-  const [time, setTime] = useState(new Date());
-  const [pulse, setPulse] = useState(0);
+  // Fix hydration: initialize time to null, only set on client after mount
+  // Server renders placeholder, client sets real time in useEffect
+  const [time, setTime] = useState<Date | null>(null);
 
   useEffect(() => {
+    // Live clock: legitimate use of setState in effect for real-time updates
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setTime(new Date());
     const timer = setInterval(() => {
       setTime(new Date());
-      setPulse((p) => p + 1);
     }, 1000);
     return () => clearInterval(timer);
   }, []);
@@ -96,8 +99,8 @@ export function CommandCenter() {
               <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500" />
             </span>
             <span className="text-sm font-semibold">LIVE · Update setiap detik</span>
-            <span className="text-xs text-gold font-mono tabular-nums">
-              {time.toLocaleTimeString("id-ID", { hour12: false })}
+            <span className="text-xs text-gold font-mono tabular-nums" suppressHydrationWarning>
+              {time ? time.toLocaleTimeString("id-ID", { hour12: false }) : "--:--:--"}
             </span>
           </div>
         </motion.div>
