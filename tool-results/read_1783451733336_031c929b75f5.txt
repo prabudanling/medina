@@ -1,0 +1,2002 @@
+     1→     1→MEDINA CAPITAL
+     2→     2→
+     3→     3→Masyarakat Ekosistem Digital Nasional
+     4→     4→
+     5→     5→────────────────────────────────────────
+     6→     6→
+     7→     7→Master Document 165 PGA
+     8→     8→
+     9→     9→Completed
+    10→    10→
+    11→    11→Grand Design Ekosistem Digital Nasional Indonesia
+    12→    12→20 Domain × 165 Dokumen — Arsitektur Lengkap Transformasi Digital
+    13→    13→Berdaulat
+    14→    14→
+    15→    15→Versi 1.0.0 | Juli 2026 | Status Final — Ready for Implementation
+    16→    16→
+    17→    17→DISEUSUN OLEH DEWAN PAKAR 46 LINTAS BIDANG • 150+ TAHUN PENGALAMAN
+    18→    18→
+    19→    19→EXECUTIVE SUMMARY
+    20→    20→
+    21→    21→MEDINA CAPITAL (Masyarakat Ekosistem Digital Nasional) adalah inisiatif
+    22→    22→strategis nasional yang bertujuan menjadikan Indonesia sebagai Negara
+    23→    23→Digital Berdaulat, Maju, Inklusif dan Berkelas Dunia pada tahun 2030.
+    24→    24→Dokumen Master 165 PGA (Policy, Governance & Architecture) ini merupakan
+    25→    25→arsitektur dokumentasi paling lengkap dan terintegrasi yang pernah
+    26→    26→disusun untuk ekosistem transformasi digital Indonesia, berstandar
+    27→    27→sovereign-grade dan melampaui benchmark global termasuk Dubai (UAE
+    28→    28→PASS/DubaiNow/DIFC), Saudi Arabia (Vision 2030/NAFATH/PIF), dan
+    29→    29→Singapore (Smart Nation/SingPass/Temasek).
+    30→    30→
+    31→    31→Dokumen ini disusun oleh Dewan Pakar 46 lintas bidang dengan total
+    32→    32→pengalaman gabungan lebih dari 150 tahun, mencakup seluruh aspek
+    33→    33→ekosistem digital nasional: dari identitas peradaban hingga sistem
+    34→    34→hukum, dari visi strategis hingga keamanan siber, dari platform INA GOV
+    35→    35→hingga kesiapan quantum computing. Total 20 Domain strategis dijabarkan
+    36→    36→ke dalam 165 dokumen PGA yang masing-masing memiliki tujuan, elemen
+    37→    37→kunci, pemilik tanggung jawab (owner), dan metrik keberhasilan yang
+    38→    38→terukur.
+    39→    39→
+    40→    40→  -----------------------------------------------------------------------
+    41→    41→  Investasi Total                     Rp2.000+ Triliun (2026-2035)
+    42→    42→  ----------------------------------- -----------------------------------
+    43→    43→  Smart City Target                   514 Kabupaten/Kota
+    44→    44→
+    45→    45→  INA GOV Users                       280 Juta Pengguna Aktif
+    46→    46→
+    47→    47→  E-Government Target                 Top 10 Global Index 2030
+    48→    48→
+    49→    49→  Digital Sovereignty                 100% Data di Cloud Nasional
+    50→    50→
+    51→    51→  Cybersecurity                       National SOC 24/7, Zero Trust
+    52→    52→
+    53→    53→  Economic Impact                     Rp8.500 Triliun
+    54→    54→  -----------------------------------------------------------------------
+    55→    55→
+    56→    56→DOMAIN 1 | IDENTITY & CIVILIZATION
+    57→    57→
+    58→    58→Fondasi Jati Diri MEDINA — Siapa Kita, Dari Mana, Ke Mana
+    59→    59→
+    60→    60→Range: PGA-001 s/d PGA-008 | Total: 8 Dokumen
+    61→    61→
+    62→    62→PGA-001: Vision Statement MEDINA CAPITAL 2030
+    63→    63→
+    64→    64→Pernyataan Visi MEDINA CAPITAL 2030
+    65→    65→
+    66→    66→Tujuan: Menetapkan visi tunggal MEDINA CAPITAL sebagai panduan tertinggi
+    67→    67→seluruh ekosistem digital nasional menuju Indonesia Digital Berdaulat
+    68→    68→2030.
+    69→    69→
+    70→    70→Elemen Kunci:
+    71→    71→
+    72→    72→-   Visi Utama: Menjadi Penggerak Utama Kolaborasi Multi-Pihak untuk
+    73→    73→    Mewujudkan Indonesia sebagai Negara Digital Berdaulat, Maju,
+    74→    74→    Inklusif dan Berkelas Dunia.
+    75→    75→
+    76→    76→-   Visi Paragraf: MEDINA CAPITAL menghubungkan pemerintah, swasta,
+    77→    77→    akademisi, dan masyarakat dalam satu platform kolaborasi nasional,
+    78→    78→    mentransformasi 514 kab/kota menjadi smart city melalui INA GOV
+    79→    79→    Super App, menempatkan Indonesia setara dengan Dubai, Saudi Arabia,
+    80→    80→    dan Singapore.
+    81→    81→
+    82→    82→-   Dampak: 100% layanan publik digital, 514 smart city, 280 juta
+    83→    83→    pengguna, Indonesia Top 10 UN E-Government Index, kedaulatan data
+    84→    84→    nasional terjaga.
+    85→    85→
+    86→    86→-   Prinsip Non-Negotiable: Berdaulat (data milik rakyat), Inklusif
+    87→    87→    (layanan tanpa diskriminasi), Terukur (berbasis data), Aman
+    88→    88→    (cybersecurity kelas dunia), Berkelanjutan (green infrastructure).
+    89→    89→
+    90→    90→-   Visi Inter-Temporal: 2026 fondasi, 2027 integrasi inti, 2028 300
+    91→    91→    kab/kota, 2029 400 kab/kota, 2030 514 + Top 10 E-Government, 2035
+    92→    92→    regional digital leader.
+    93→    93→
+    94→    94→-   Slogan: Satu Ekosistem - Satu Data - Satu Portal - Satu Indonesia
+    95→    95→    Digital.
+    96→    96→
+    97→    97→Owner: Dewan Pembina MEDINA CAPITAL
+    98→    98→
+    99→    99→Metrik Keberhasilan:
+   100→   100→
+   101→   101→-   Top 10 E-Government Index 2030
+   102→   102→
+   103→   103→-   514 kab/kota terkoneksi
+   104→   104→
+   105→   105→-   280 juta akun digital aktif
+   106→   106→
+   107→   107→PGA-002: Mission Statement MEDINA CAPITAL
+   108→   108→
+   109→   109→Pernyataan Misi MEDINA CAPITAL
+   110→   110→
+   111→   111→Tujuan: Menjabarkan visi menjadi misi operasional yang dapat dieksekusi
+   112→   112→oleh 9 direktorat, PMO, Innovation Lab, dan seluruh mitra ekosistem.
+   113→   113→
+   114→   114→Elemen Kunci:
+   115→   115→
+   116→   116→-   Misi Utama: Membangun ekosistem digital nasional terpadu yang
+   117→   117→    berdaulat, inklusif, dan berdaya saing global melalui kolaborasi
+   118→   118→    pemerintah, swasta, akademisi, dan masyarakat.
+   119→   119→
+   120→   120→-   7 Misi Prioritas: (1) INA GOV super app layanan publik; (2)
+   121→   121→    Integrasi SPBE nasional; (3) 514 smart city dan smart village; (4)
+   122→   122→    Cloud dan data center nasional; (5) Kedaulatan siber Indonesia; (6)
+   123→   123→    Ekonomi digital dan investasi; (7) Literasi digital dan talenta
+   124→   124→    nasional.
+   125→   125→
+   126→   126→-   Misi per Fungsi: Pemerintahan (efisiensi birokrasi, transparansi);
+   127→   127→    Ekonomi (UMKM digital, startup, investasi); Sosial (kesenjangan
+   128→   128→    digital, inklusi); Keamanan (cyber defense, data protection).
+   129→   129→
+   130→   130→-   Alignment: RPJMN 2025-2029, Perpres No. 95 Tahun 2018 tentang SPBE,
+   131→   131→    dan SDGs PBB.
+   132→   132→
+   133→   133→-   Narasi: MEDINA CAPITAL adalah jembatan antara Visi Indonesia Emas
+   134→   134→    2045 dan realitas transformasi digital hari ini, bukan sekadar
+   135→   135→    proyek teknologi melainkan pembangunan peradaban digital.
+   136→   136→
+   137→   137→Owner: Ketua Umum MEDINA CAPITAL
+   138→   138→
+   139→   139→Metrik Keberhasilan:
+   140→   140→
+   141→   141→-   100% layanan publik digital terintegrasi
+   142→   142→
+   143→   143→-   80% kepuasan masyarakat
+   144→   144→
+   145→   145→PGA-003: Founders Philosophy and Guiding Principles
+   146→   146→
+   147→   147→Filosofi Pendiri dan Prinsip Panduan MEDINA
+   148→   148→
+   149→   149→Tujuan: Mendokumentasikan filosofi pendiri MEDINA CAPITAL dan 9 pilar
+   150→   150→prinsip panduan yang mengikat seluruh ekosistem digital nasional.
+   151→   151→
+   152→   152→Elemen Kunci:
+   153→   153→
+   154→   154→-   Filosofi Pendiri: Digital adalah hak rakyat, bukan privilese. Setiap
+   155→   155→    warga negara berhak mengakses layanan publik secara digital tanpa
+   156→   156→    diskriminasi geografis, ekonomis, atau sosial.
+   157→   157→
+   158→   158→-   9 Pilar: (1) Kedaulatan Digital; (2) Kolaborasi Gotong Royong; (3)
+   159→   159→    Keamanan Siber Utama; (4) Inklusivitas Total; (5) Berbasis Data dan
+   160→   160→    Bukti; (6) Agile dan Adaptif; (7) Transparansi Akuntabel; (8)
+   161→   161→    Keberlanjutan Hijau; (9) Kemanfaatan Nyata bagi Rakyat.
+   162→   162→
+   163→   163→-   Inspirasi Historis: Semangat Sumpah Pemuda 1928 (persatuan),
+   164→   164→    Proklamasi 1945 (kemerdekaan), Visi Indonesia Emas 2045 (kemajuan)
+   165→   165→    diadaptasi ke era digital.
+   166→   166→
+   167→   167→-   Benchmarking Global: Dubai (UAE PASS/DubaiNow), Saudi Arabia (Vision
+   168→   168→    2030/NAFATH), Singapore (Smart Nation/SingPass) diadaptasi konteks
+   169→   169→    Indonesia.
+   170→   170→
+   171→   171→-   Implementasi: 9 pilar tertuang dalam AD/ART, dijadikan KPI
+   172→   172→    direktorat, dan diajarkan dalam onboarding seluruh anggota
+   173→   173→    ekosistem.
+   174→   174→
+   175→   175→Owner: Dewan Pakar dan Pendiri MEDINA CAPITAL
+   176→   176→
+   177→   177→Metrik Keberhasilan:
+   178→   178→
+   179→   179→-   Skor Kepatuhan Prinsip >= 85% tahunan
+   180→   180→
+   181→   181→PGA-004: Story of Origin / Narrative of Origin
+   182→   182→
+   183→   183→Kisah Asal-usul dan Narasi Pendirian MEDINA
+   184→   184→
+   185→   185→Tujuan: Mendokumentasikan kisah pendirian MEDINA CAPITAL sebagai narasi
+   186→   186→inspiratif yang menyatukan seluruh pemangku kepentingan.
+   187→   187→
+   188→   188→Elemen Kunci:
+   189→   189→
+   190→   190→-   Kisah Pendirian: MEDINA CAPITAL lahir dari kesadaran kolektif bahwa
+   191→   191→    Indonesia dengan 280 juta penduduk dan 514 kab/kota masih menghadapi
+   192→   192→    kesenjangan digital tajam dengan hanya 40% layanan publik
+   193→   193→    terintegrasi.
+   194→   194→
+   195→   195→-   Konteks: Indonesia menempati peringkat 73 UN E-Government Index
+   196→   196→    padahal memiliki potensi digital terbesar di ASEAN, sementara
+   197→   197→    Singapore peringkat 12 dan Korea Selatan peringkat 3.
+   198→   198→
+   199→   199→-   Tokoh Kunci: Pemimpin dari pemerintah, BUMN, swasta teknologi,
+   200→   200→    akademisi, dan komunitas digital yang sepakat Indonesia membutuhkan
+   201→   201→    satu ekosistem terpadu.
+   202→   202→
+   203→   203→-   Titik Balik: Workshop nasional transformasi digital 2026 yang
+   204→   204→    menghasilkan kesepakatan pembentukan MEDINA CAPITAL sebagai
+   205→   205→    organisasi payung.
+   206→   206→
+   207→   207→-   Narasi: Dari 514 kabupaten terfragmentasi lahir satu ekosistem
+   208→   208→    digital menyatu. Dari antrian panjang di kantor pemerintahan lahir
+   209→   209→    layanan satu klik.
+   210→   210→
+   211→   211→-   Nama MEDINA: Akronim Masyarakat Ekosistem Digital Nasional,
+   212→   212→    merepresentasikan kota Madinah sebagai pusat peradaban ilmu dan tata
+   213→   213→    kelola.
+   214→   214→
+   215→   215→Owner: Sekretaris Jenderal MEDINA CAPITAL
+   216→   216→
+   217→   217→PGA-005: Core Values Charter
+   218→   218→
+   219→   219→Piagam Nilai-Nilai Inti MEDINA
+   220→   220→
+   221→   221→Tujuan: Menetapkan 9 nilai inti yang menjadi kompas moral dan
+   222→   222→operasional seluruh ekosistem MEDINA CAPITAL.
+   223→   223→
+   224→   224→Elemen Kunci:
+   225→   225→
+   226→   226→-   KEDAULATAN: Data rakyat Indonesia harus dikuasai dan dilindungi oleh
+   227→   227→    Indonesia, tidak ada byte data strategis jatuh ke pihak asing tanpa
+   228→   228→    mekanisme ketat.
+   229→   229→
+   230→   230→-   KOLABORASI: Transformasi digital tidak bisa dilakukan sendiri,
+   231→   231→    pemerintah, swasta, akademisi, dan masyarakat harus bergandengan
+   232→   232→    tangan dalam semangat gotong royong digital.
+   233→   233→
+   234→   234→-   TRANSPARANSI: Seluruh proses keputusan, alokasi anggaran, dan
+   235→   235→    kinerja harus dapat diakses publik melalui dashboard real-time.
+   236→   236→
+   237→   237→-   INKLUSIVITAS: Tidak boleh ada warga yang tertinggal, desa terpencil,
+   238→   238→    penyandang disabilitas, dan lansia harus memiliki akses digital yang
+   239→   239→    setara.
+   240→   240→
+   241→   241→-   INOVASI: Terus mendorong adopsi AI, IoT, blockchain untuk memberikan
+   242→   242→    pelayanan terbaik kepada rakyat Indonesia.
+   243→   243→
+   244→   244→-   KEAMANAN: Cybersecurity bukan opsi melainkan fondasi, setiap sistem
+   245→   245→    harus melewati standar keamanan tertinggi sebelum diluncurkan.
+   246→   246→
+   247→   247→-   KEBERLANJUTAN: Infrastruktur digital ramah lingkungan, menggunakan
+   248→   248→    energi terbarukan, mendukung target Net Zero Indonesia 2060.
+   249→   249→
+   250→   250→-   AKUNTABEL: Setiap direktorat memiliki KPI jelas, diukur berkala, dan
+   251→   251→    dipertanggungjawabkan secara transparan.
+   252→   252→
+   253→   253→-   KEMANFAATAN: Teknologi harus memberi manfaat nyata kepada rakyat,
+   254→   254→    bukan sekadar proyek vanity.
+   255→   255→
+   256→   256→Owner: Dewan Pengawas MEDINA CAPITAL
+   257→   257→
+   258→   258→Metrik Keberhasilan:
+   259→   259→
+   260→   260→-   Survei tahunan skor nilai >= 85%
+   261→   261→
+   262→   262→PGA-006: Identity and Positioning Paper
+   263→   263→
+   264→   264→Dokumen Identitas dan Posisi Pasar MEDINA
+   265→   265→
+   266→   266→Tujuan: Menetapkan identitas brand MEDINA CAPITAL dan positioning
+   267→   267→strategis di pasar global ekosistem digital nasional.
+   268→   268→
+   269→   269→Elemen Kunci:
+   270→   270→
+   271→   271→-   Brand Identity: MEDINA CAPITAL = Masyarakat Ekosistem Digital
+   272→   272→    Nasional. Warna Deep Navy, Digital Blue, Sovereign Gold. Logo
+   273→   273→    mencerminkan integrasi digital dan kedaulatan.
+   274→   274→
+   275→   275→-   Positioning: The National Digital Transformation Enabler,
+   276→   276→    satu-satunya ekosistem kolaborasi digital yang didukung pemerintah,
+   277→   277→    swasta, dan akademisi secara resmi di Indonesia.
+   278→   278→
+   279→   279→-   Diferensiasi: (1) Coverage 514 kab/kota; (2) Integrasi penuh SPBE
+   280→   280→    Perpres 95/2018; (3) INA GOV Super App end-to-end; (4) Benchmarking
+   281→   281→    Dubai-Saudi-Singapore; (5) Multi-stakeholder governance model.
+   282→   282→
+   283→   283→-   Persona Organisasi: Visioner, Terpercaya, Berdaulat, Inklusif,
+   284→   284→    Kolaboratif.
+   285→   285→
+   286→   286→-   Global Benchmarking: MEDINA diposisikan setara DIFC Dubai, PIF Saudi
+   287→   287→    Arabia, Temasek Singapore dalam konteks ekosistem digital dan
+   288→   288→    investasi berdaulat.
+   289→   289→
+   290→   290→-   Voice and Tone: Formal-profesional untuk dokumen resmi, inspiratif
+   291→   291→    untuk publik, teknis-presisi untuk industri, hangat-empatis untuk
+   292→   292→    rakyat.
+   293→   293→
+   294→   294→Owner: Direktorat Komunikasi MEDINA CAPITAL
+   295→   295→
+   296→   296→PGA-007: Manifesto / Declaration of Purpose
+   297→   297→
+   298→   298→Manifesto dan Deklarasi Tujuan MEDINA
+   299→   299→
+   300→   300→Tujuan: Deklarasi formal MEDINA CAPITAL kepada bangsa dan dunia tentang
+   301→   301→tujuan, komitmen, dan ajakan kolaborasi transformasi digital nasional.
+   302→   302→
+   303→   303→Elemen Kunci:
+   304→   304→
+   305→   305→-   Deklarasi: Kami, Masyarakat Ekosistem Digital Nasional,
+   306→   306→    mendeklarasikan komitmen mewujudkan Indonesia sebagai negara digital
+   307→   307→    berdaulat, maju, inklusif, dan berkelas dunia.
+   308→   308→
+   309→   309→-   Komitmen: 100% layanan publik digital, 514 smart city, 280 juta akun
+   310→   310→    aktif, kedaulatan data nasional, Indonesia Top 10 E-Government
+   311→   311→    Index.
+   312→   312→
+   313→   313→-   Ajakan: Kepada pemerintah (regulasi pro-digital), investor
+   314→   314→    (ekosistem digital terbesar ASEAN), akademisi (riset dan inovasi),
+   315→   315→    rakyat (adopsi dan partisipasi), dunia (kemitraan setara).
+   316→   316→
+   317→   317→-   Narasi: Ini bukan sekadar proyek teknologi. Ini adalah gerakan
+   318→   318→    kemerdekaan digital kedua bagi Indonesia.
+   319→   319→
+   320→   320→-   Call to Action: Bergabunglah dengan MEDINA CAPITAL. Dukunglah INA
+   321→   321→    GOV. Investasikan dalam infrastruktur digital berdaulat. Jadilah
+   322→   322→    bagian dari sejarah.
+   323→   323→
+   324→   324→-   Alignment: Selaras dengan Visi Indonesia Emas 2045, RPJMN 2025-2029,
+   325→   325→    dan SDGs PBB.
+   326→   326→
+   327→   327→Owner: Dewan Pembina MEDINA CAPITAL
+   328→   328→
+   329→   329→PGA-008: Whitepaper / Concept Paper MEDINA CAPITAL 2030
+   330→   330→
+   331→   331→Buku Putih MEDINA CAPITAL 2030
+   332→   332→
+   333→   333→Tujuan: Dokumen konsep utama yang merangkum seluruh ekosistem MEDINA
+   334→   334→CAPITAL untuk audiens eksekutif dan investor global.
+   335→   335→
+   336→   336→Elemen Kunci:
+   337→   337→
+   338→   338→-   Executive Summary: MEDINA CAPITAL adalah ekosistem digital nasional
+   339→   339→    terpadu senilai Rp2.000+ triliun investasi, melayani 280+ juta
+   340→   340→    rakyat melalui INA GOV Super App.
+   341→   341→
+   342→   342→-   Problem Statement: Indonesia peringkat 73 E-Government Index, hanya
+   343→   343→    40% layanan terintegrasi, 514 kab/kota terfragmentasi, kesenjangan
+   344→   344→    digital masih lebar.
+   345→   345→
+   346→   346→-   Solution: Platform INA GOV, 9 direktorat fungsional, PMO nasional,
+   347→   347→    Innovation Lab, benchmarking terstruktur Dubai-Saudi-Singapore.
+   348→   348→
+   349→   349→-   Market Opportunity: Pasar teknologi pemerintahan ASEAN USD 15
+   350→   350→    billion (2025) menuju USD 40 billion (2035), Indonesia adalah pasar
+   351→   351→    terbesar.
+   352→   352→
+   353→   353→-   Business Model: Langganan pemerintah 40%, revenue sharing layanan
+   354→   354→    digital 30%, investasi digital economy 20%, pendanaan hibah/CSR 10%.
+   355→   355→
+   356→   356→-   Financial Projections: Investasi Rp2.000 triliun, economic impact
+   357→   357→    Rp8.500 triliun, cost savings pemerintah Rp500 triliun per tahun
+   358→   358→    pada 2030.
+   359→   359→
+   360→   360→-   Roadmap: 2026 formasi legal, 2027 integrasi inti 100 kab/kota, 2028
+   361→   361→    INA GOV nasional launch, 2030 514 kab/kota full coverage + Top 10
+   362→   362→    E-Government.
+   363→   363→
+   364→   364→Owner: CEO MEDINA CAPITAL Holding
+   365→   365→
+   366→   366→DOMAIN 2 | STRATEGY & DIRECTION
+   367→   367→
+   368→   368→Arah Strategis MEDINA — Ke Mana Bergerak dan Bagaimana Menang
+   369→   369→
+   370→   370→Range: PGA-009 s/d PGA-016 | Total: 8 Dokumen
+   371→   371→
+   372→   372→PGA-009: Strategic Masterplan 3-10 Years
+   373→   373→
+   374→   374→Masterplan Strategis MEDINA 2026-2035
+   375→   375→
+   376→   376→Tujuan: Masterplan strategis dengan analisis SWOT/PESTEL dan inisiatif
+   377→   377→strategis terprioritas untuk transformasi digital nasional Indonesia.
+   378→   378→
+   379→   379→Elemen Kunci:
+   380→   380→
+   381→   381→-   SWOT: Strengths (280 juta penduduk, dukungan pemerintah, pasar
+   382→   382→    terbesar ASEAN); Weaknesses (infrastruktur tidak merata, talenta
+   383→   383→    digital kurang); Opportunities (AI revolution, demographic
+   384→   384→    dividend); Threats (cyber attacks, digital divide, tech dependency).
+   385→   385→
+   386→   386→-   PESTEL: Political (Perpres 95/2018, dukungan presiden); Economic
+   387→   387→    (ekonomi digital Rp2.000+ triliun); Social (280 juta pengguna
+   388→   388→    potensial); Technological (AI, cloud, IoT, 5G); Environmental (Net
+   389→   389→    Zero 2060); Legal (UU PDP, regulasi SPBE).
+   390→   390→
+   391→   391→-   Objectives: 514 smart city, 280 juta INA GOV users, 100% kedaulatan
+   392→   392→    data, Cybersecurity Tier 1, Top 10 E-Government Index, ekonomi
+   393→   393→    digital Rp8.500 triliun.
+   394→   394→
+   395→   395→-   Timeline: 2026 fondasi legal-formasi, 2027 integrasi inti + 100
+   396→   396→    kab/kota, 2028 300 kab/kota + INA GOV launch, 2029 400 kab/kota,
+   397→   397→    2030 514 + Top 10 global, 2035 regional digital leader.
+   398→   398→
+   399→   399→-   Resource Allocation: Platform dan Aplikasi 30%, Infrastruktur 25%,
+   400→   400→    SDM dan Literasi 15%, Cybersecurity 15%, R&D 10%, Lainnya 5%.
+   401→   401→
+   402→   402→Owner: CEO dan Dewan Pakar MEDINA CAPITAL
+   403→   403→
+   404→   404→Metrik Keberhasilan:
+   405→   405→
+   406→   406→-   Investasi Rp2.000+T terrealisasi
+   407→   407→
+   408→   408→-   Top 10 E-Government 2030
+   409→   409→
+   410→   410→PGA-010: Business Model and Value Architecture
+   411→   411→
+   412→   412→Model Bisnis dan Arsitektur Nilai MEDINA
+   413→   413→
+   414→   414→Tujuan: Business model canvas MEDINA CAPITAL dengan arsitektur nilai
+   415→   415→dari pemerintah hingga rakyat dan mitra global.
+   416→   416→
+   417→   417→Elemen Kunci:
+   418→   418→
+   419→   419→-   Canvas Lengkap: 9 blok BMC (Customer Segments, Value Propositions,
+   420→   420→    Channels, Customer Relationships, Revenue Streams, Key Resources,
+   421→   421→    Key Activities, Key Partnerships, Cost Structure).
+   422→   422→
+   423→   423→-   Value Proposition: Pemerintah (efisiensi birokrasi, transparansi,
+   424→   424→    data-driven decision); Rakyat (layanan cepat, satu portal, akses
+   425→   425→    universal); Investor (ekosistem terbesar ASEAN, regulasi jelas);
+   426→   426→    Mitra Global (transparansi, kepastian, pasar besar).
+   427→   427→
+   428→   428→-   Revenue Streams: Langganan pemerintah 40%, revenue sharing layanan
+   429→   429→    digital 30%, investasi digital economy 20%, pendanaan hibah dan CSR
+   430→   430→    10%.
+   431→   431→
+   432→   432→-   Cost Structure: Platform dan infrastruktur 35%, SDM 20%,
+   433→   433→    cybersecurity 15%, R&D 12%, operasional 10%, marketing 8%.
+   434→   434→
+   435→   435→-   Unit Economics: Cost per citizen served target Rp50.000 per tahun
+   436→   436→    pada 2030 (vs Rp200.000 saat ini), EBITDA margin target 20%, payback
+   437→   437→    period 7 tahun.
+   438→   438→
+   439→   439→-   Key Partners: Pemerintah (Kemenkomdigi), BUMN (Telkom, BRI), Swasta
+   440→   440→    (GoTo, Tokopedia), Akademisi (UI, ITB, UGM), Global (World Bank,
+   441→   441→    ADB, UNDP).
+   442→   442→
+   443→   443→Owner: CFO dan CSO MEDINA CAPITAL
+   444→   444→
+   445→   445→PGA-011: Market Landscape and Industry Map
+   446→   446→
+   447→   447→Peta Lanskap Pasar dan Industri Digital Indonesia
+   448→   448→
+   449→   449→Tujuan: Pemetaan pasar digital Indonesia dan posisi kompetitif MEDINA
+   450→   450→CAPITAL di ekosistem transformasi digital global.
+   451→   451→
+   452→   452→Elemen Kunci:
+   453→   453→
+   454→   454→-   Market Size: Pasar teknologi pemerintahan Indonesia USD 8
+   455→   455→    billion (2025) menuju USD 25 billion (2035), CAGR 12%. Smart city
+   456→   456→    global USD 1.5 trillion pada 2030.
+   457→   457→
+   458→   458→-   Industry Trends: Digital government (e-gov, e-procurement), smart
+   459→   459→    city (IoT, sensors, analytics), AI dan big data (NLP, predictive
+   460→   460→    analytics), sovereign cloud, cybersecurity.
+   461→   461→
+   462→   462→-   Competitive Landscape: Dubai (UAE PASS, DubaiNow, DIFC), Saudi
+   463→   463→    Arabia (NAFATH, Absher, PIF), Singapore (SingPass, LifeSG, Temasek),
+   464→   464→    India (Aadhaar, UPI, DigiLocker), Estonia (X-Road, e-Residency).
+   465→   465→
+   466→   466→-   Indonesia Position: Market terbesar ASEAN namun adoption paling
+   467→   467→    rendah. Gap inilah yang menjadi peluang besar MEDINA CAPITAL.
+   468→   468→
+   469→   469→-   Technology Landscape: Cloud computing, AI/ML, blockchain, IoT, 5G,
+   470→   470→    edge computing, quantum computing (future).
+   471→   471→
+   472→   472→-   Opportunity Mapping: 7 segmen prioritas: e-government platform,
+   473→   473→    smart city/village, national data exchange, AI dan analytics,
+   474→   474→    cybersecurity, digital identity, digital economy enablement.
+   475→   475→
+   476→   476→Owner: CSO MEDINA CAPITAL
+   477→   477→
+   478→   478→PGA-012: Go-To-Market Strategy
+   479→   479→
+   480→   480→Strategi Go-to-Market MEDINA
+   481→   481→
+   482→   482→Tujuan: Strategi masuk pasar untuk setiap segmen layanan dan solusi
+   483→   483→digital MEDINA CAPITAL.
+   484→   484→
+   485→   485→Elemen Kunci:
+   486→   486→
+   487→   487→-   Target Market: Tier 1 (Pemerintah Pusat, Provinsi, Kota Besar); Tier
+   488→   488→    2 (Kabupaten, Kota Sedang); Tier 3 (Desa, Daerah Tertinggal).
+   489→   489→
+   490→   490→-   Value Proposition per Segment: Pemerintah (efisiensi, transparansi,
+   491→   491→    compliance SPBE); Rakyat (kemudahan, kecepatan, inklusi); UMKM
+   492→   492→    (akses pasar, digitalisasi); Investor (kepastian, skala, return).
+   493→   493→
+   494→   494→-   Pricing Strategy: Freemium untuk rakyat (layanan dasar gratis),
+   495→   495→    subscription berbasis populasi untuk pemerintah, enterprise untuk
+   496→   496→    mitra korporasi.
+   497→   497→
+   498→   498→-   Distribution Channels: INA GOV Super App, Web Portal, Call Center,
+   499→   499→    Kiosk Digital, Chatbot AI, API Gateway untuk developer.
+   500→   500→
+   501→   501→-   Launch Plan: 2026 pilot 10 kab/kota, 2027 100 kab/kota onboarding,
+   502→   502→    2028 INA GOV nasional launch, 2029 400 kab/kota, 2030 514 full
+   503→   503→    coverage.
+   504→   504→
+   505→   505→-   Metrics: User acquisition 50 juta per tahun, retention 85%, NPS 60+,
+   506→   506→    adoption rate pemerintah 90%.
+   507→   507→
+   508→   508→Owner: CMO MEDINA CAPITAL
+   509→   509→
+   510→   510→PGA-013: Ecosystem Strategy
+   511→   511→
+   512→   512→Strategi Ekosistem Kolaborasi MEDINA
+   513→   513→
+   514→   514→Tujuan: Strategi membangun ekosistem multi-stakeholder sebagai flywheel
+   515→   515→growth transformasi digital nasional.
+   516→   516→
+   517→   517→Elemen Kunci:
+   518→   518→
+   519→   519→-   Ecosystem Map: MEDINA CAPITAL -> 9 Direktorat -> Pemerintah ->
+   520→   520→    BUMN/BUMD -> Swasta dan Startup -> Akademisi dan Riset -> Masyarakat
+   521→   521→    -> Investor -> Mitra Global.
+   522→   522→
+   523→   523→-   Flywheel Effect: Setiap kab/kota baru meningkatkan volume data ->
+   524→   524→    menarik developer -> menarik investor -> meningkatkan layanan ->
+   525→   525→    menarik lebih banyak pengguna -> loop berulang.
+   526→   526→
+   527→   527→-   Platform Strategy: MEDINA Platform sebagai digital backbone berisi
+   528→   528→    marketplace layanan, API gateway, data exchange, analytics
+   529→   529→    dashboard, dan e-learning platform.
+   530→   530→
+   531→   531→-   Ecosystem Governance: Dewan Ekosistem quarterly meeting, shared KPIs
+   532→   532→    antar anggota, profit-sharing mechanism, conflict resolution
+   533→   533→    protocol.
+   534→   534→
+   535→   535→-   Partner Tiers: Strategic Partners (pemerintah, BUMN), Implementation
+   536→   536→    Partners (system integrator), Innovation Partners (startup,
+   537→   537→    universitas), Community Partners (komunitas digital).
+   538→   538→
+   539→   539→-   Monetization: Transaction fee 1-2%, subscription SaaS untuk
+   540→   540→    pemerintah, certification fees, data licensing (anonymized).
+   541→   541→
+   542→   542→Owner: Chief Ecosystem Officer MEDINA CAPITAL
+   543→   543→
+   544→   544→PGA-014: Expansion and International Strategy
+   545→   545→
+   546→   546→Strategi Ekspansi dan Internasional MEDINA
+   547→   547→
+   548→   548→Tujuan: Strategi ekspansi MEDINA ke pasar global dan posisi Indonesia
+   549→   549→sebagai digital sovereign di kancah internasional.
+   550→   550→
+   551→   551→Elemen Kunci:
+   552→   552→
+   553→   553→-   Market Prioritization: Tier 1 ASEAN (Malaysia, Thailand, Vietnam,
+   554→   554→    Filipina); Tier 2 Global South (India, Nigeria, Brazil, Bangladesh);
+   555→   555→    Tier 3 Partnership (Dubai, Saudi, Singapore, Korea, Japan).
+   556→   556→
+   557→   557→-   Entry Mode: Partnership (2026-2028), Licensing platform (2029-2032),
+   558→   558→    Joint Venture (2033-2035), Knowledge Export (2035+).
+   559→   559→
+   560→   560→-   Localization Framework: Adaptasi bahasa, regulasi lokal, budaya
+   561→   561→    digital, integrasi payment gateway lokal, sertifikasi lokal.
+   562→   562→
+   563→   563→-   Diplomasi Digital: MEDINA sebagai representasi Indonesia di ITU, UN,
+   564→   564→    G20 Digital Economy Working Group, ASEAN Digital Ministers Meeting.
+   565→   565→
+   566→   566→-   Risk Management: Geopolitical risk, currency risk, IP protection,
+   567→   567→    data sovereignty per negara, force majeure protocol.
+   568→   568→
+   569→   569→-   Success Metrics: 5+ negara mengadopsi platform, Indonesia memimpin
+   570→   570→    ASEAN digital cooperation, 10+ global partnerships aktif.
+   571→   571→
+   572→   572→Owner: Direktur International Partnership MEDINA CAPITAL
+   573→   573→
+   574→   574→PGA-015: Competitive Moat and Advantage Paper
+   575→   575→
+   576→   576→Dokumen Parit Kompetitif MEDINA
+   577→   577→
+   578→   578→Tujuan: Analisis moat kompetitif MEDINA CAPITAL yang sulit ditiru oleh
+   579→   579→kompetitor domestik maupun internasional.
+   580→   580→
+   581→   581→Elemen Kunci:
+   582→   582→
+   583→   583→-   Moat 1 - Skala Nasional: 514 kab/kota dan 280 juta penduduk.
+   584→   584→    Kompetitor butuh 10-15 tahun untuk mereplikasi jangkauan ini.
+   585→   585→
+   586→   586→-   Moat 2 - Legitimasi Pemerintah: Didukung langsung pemerintah RI
+   587→   587→    melalui regulasi dan kebijakan. Kompetitor swasta tidak punya
+   588→   588→    legitimasi ini.
+   589→   589→
+   590→   590→-   Moat 3 - Integrasi SPBE: Implementasi resmi Perpres No. 95
+   591→   591→    Tahun 2018. Ini adalah mandat hukum, bukan sekadar proyek komersial.
+   592→   592→
+   593→   593→-   Moat 4 - Data Network Effect: 280 juta pengguna menghasilkan data
+   594→   594→    yang membuat platform semakin cerdas dan berharga seiring waktu.
+   595→   595→
+   596→   596→-   Moat 5 - Multi-Stakeholder Model: Model kolaborasi
+   597→   597→    pemerintah-swasta-akademisi-masyarakat yang unik dan sulit
+   598→   598→    direplikasi.
+   599→   599→
+   600→   600→-   Moat 6 - Sovereign Cloud: Infrastruktur cloud nasional menjamin
+   601→   601→    kedaulatan data. Kompetitor asing tidak diizinkan menyimpan data
+   602→   602→    strategis.
+   603→   603→
+   604→   604→Owner: CSO dan CEO MEDINA CAPITAL
+   605→   605→
+   606→   606→PGA-016: Innovation and R&D Roadmap
+   607→   607→
+   608→   608→Peta Jalan Inovasi dan Riset MEDINA
+   609→   609→
+   610→   610→Tujuan: Peta jalan inovasi dan riset untuk memastikan Indonesia tetap di
+   611→   611→garis depan teknologi digital.
+   612→   612→
+   613→   613→Elemen Kunci:
+   614→   614→
+   615→   615→-   Innovation Labs: 5 lab nasional di Jakarta, Bandung, Surabaya,
+   616→   616→    Yogyakarta, dan Makassar yang berfokus pada AI, IoT, blockchain,
+   617→   617→    cybersecurity, dan quantum computing.
+   618→   618→
+   619→   619→-   R&D Priorities: (1) AI untuk layanan publik (chatbot, NLP bahasa
+   620→   620→    Indonesia, predictive analytics); (2) Blockchain untuk identitas
+   621→   621→    digital; (3) IoT untuk smart city; (4) Quantum-resistant
+   622→   622→    cryptography.
+   623→   623→
+   624→   624→-   University Partnerships: 50+ universitas untuk riset kolaboratif,
+   625→   625→    program magang, dan talent pipeline. Minimum 5% anggaran untuk R&D.
+   626→   626→
+   627→   627→-   Patent Strategy: Target 500+ paten dalam 10 tahun, seluruh IP
+   628→   628→    dimiliki oleh konsorsium nasional Indonesia.
+   629→   629→
+   630→   630→-   Innovation Pipeline: Idea submission -> Review by Innovation Board
+   631→   631→    -> Prototyping -> Pilot -> Scale -> National rollout.
+   632→   632→
+   633→   633→-   Global Collaboration: Partnership dengan MIT Media Lab, NUS
+   634→   634→    Singapore, KAIST Korea, dan lembaga riset frontier lainnya.
+   635→   635→
+   636→   636→Owner: CAIO dan Innovation Lab Director MEDINA CAPITAL
+   637→   637→
+   638→   638→Metrik Keberhasilan:
+   639→   639→
+   640→   640→-   5 Innovation Lab operasional
+   641→   641→
+   642→   642→-   500+ paten 10 tahun
+   643→   643→
+   644→   644→-   50+ universitas mitra
+   645→   645→
+   646→   646→DOMAIN 3 | GOVERNANCE & LEGAL
+   647→   647→
+   648→   648→Tata Kelola & Hukum — Fondasi Akuntabilitas dan Kepatuhan
+   649→   649→
+   650→   650→Range: PGA-017 s/d PGA-024 | Total: 8 Dokumen
+   651→   651→
+   652→   652→PGA-017: Governance Structure and Organizational Charter
+   653→   653→
+   654→   654→Struktur Tata Kelola dan Piagam Organisasi
+   655→   655→
+   656→   656→Tujuan: Struktur tata kelola lengkap MEDINA CAPITAL dari Dewan Pembina
+   657→   657→hingga unit pelaksana di lapangan.
+   658→   658→
+   659→   659→Elemen Kunci:
+   660→   660→
+   661→   661→-   Struktur Puncak: Dewan Pembina (National Advisory Board) -> Dewan
+   662→   662→    Komisaris (Board of Commissioners) -> CEO.
+   663→   663→
+   664→   664→-   C-Suite: CEO, Chief Investment Officer (CIO), Chief Digital Officer
+   665→   665→    (CDO), Chief AI Officer (CAIO), Chief Technology Officer (CTO),
+   666→   666→    Chief Financial Officer (CFO), Chief Risk Officer (CRO), Chief Legal
+   667→   667→    Officer (CLO).
+   668→   668→
+   669→   669→-   9 Direktorat: Government Transformation, Smart City dan Smart
+   670→   670→    Village, AI dan Data Platform, AI dan Innovation Center, Cyber
+   671→   671→    Security dan National SOC, Investment dan Capital Markets,
+   672→   672→    International Partnership, PMO National, Komunikasi dan Ekosistem.
+   673→   673→
+   674→   674→-   Unit Pendukung: PMO National, Innovation Lab dan Center of
+   675→   675→    Excellence, Internal Audit, Compliance Office.
+   676→   676→
+   677→   677→-   Decision Framework: Strategis (Dewan Pembina), Operasional (CEO +
+   678→   678→    C-Suite), Teknis (Direktorat), Lapangan (Tim Implementasi Daerah).
+   679→   679→
+   680→   680→-   RACI Matrix untuk setiap program dan proyek nasional. Meeting
+   681→   681→    cadence dari weekly hingga quarterly.
+   682→   682→
+   683→   683→Owner: Dewan Komisaris dan CEO MEDINA CAPITAL
+   684→   684→
+   685→   685→PGA-018: Legal Framework and Regulatory Compliance
+   686→   686→
+   687→   687→Kerangka Hukum dan Kepatuhan Regulasi
+   688→   688→
+   689→   689→Tujuan: Memastikan seluruh operasi MEDINA CAPITAL sesuai dengan
+   690→   690→peraturan perundang-undangan Indonesia dan standar internasional.
+   691→   691→
+   692→   692→Elemen Kunci:
+   693→   693→
+   694→   694→-   Dasar Hukum: Perpres No. 95 Tahun 2018 (SPBE), UU No. 27 Tahun 2022
+   695→   695→    (PDP), UU No. 1 Tahun 2024 (PDE), PP No. 71 Tahun 2019,
+   696→   696→    Permenkomdigi terkait.
+   697→   697→
+   698→   698→-   Compliance Areas: Data privacy (UU PDP), cybersecurity (BSSN
+   699→   699→    regulation), procurement (PP 16/2018), financial management
+   700→   700→    (PPK/PPA), anti-corruption (UU Tipikor).
+   701→   701→
+   702→   702→-   International Standards: ISO 27001 (information security), ISO 27701
+   703→   703→    (privacy), ISO 20000 (IT service), COBIT (IT governance), NIST
+   704→   704→    Framework (cybersecurity).
+   705→   705→
+   706→   706→-   Risk Register: 50+ risiko hukum teridentifikasi dengan rencana
+   707→   707→    mitigasi dan timeline penyelesaian.
+   708→   708→
+   709→   709→-   Annual Compliance Audit oleh Big Four atau lembaga akreditasi
+   710→   710→    nasional. Hasil dipublikasikan transparan.
+   711→   711→
+   712→   712→Owner: CLO MEDINA CAPITAL
+   713→   713→
+   714→   714→Metrik Keberhasilan:
+   715→   715→
+   716→   716→-   100% compliance SPBE
+   717→   717→
+   718→   718→-   ISO 27001 certified
+   719→   719→
+   720→   720→-   Zero major legal violation
+   721→   721→
+   722→   722→PGA-019: Board of Directors and Advisory Charter
+   723→   723→
+   724→   724→Piagam Dewan Direksi dan Penasihat
+   725→   725→
+   726→   726→Tujuan: Peran, tanggung jawab, dan mekanisme kerja Dewan Direksi dan
+   727→   727→Dewan Penasihat MEDINA CAPITAL.
+   728→   728→
+   729→   729→Elemen Kunci:
+   730→   730→
+   731→   731→-   Dewan Pembina: Tokoh nasional dari pemerintah, swasta, dan akademisi
+   732→   732→    yang memberikan arahan strategis dan legitimasi politik.
+   733→   733→
+   734→   734→-   Dewan Komisaris: Pengawas profesional independen. Minimal 50%
+   735→   735→    komisaris harus independen sesuai regulasi perseroan terbatas.
+   736→   736→
+   737→   737→-   Advisory Board Internasional: Pakar global dari Dubai Smart City,
+   738→   738→    Saudi PIF, Singapore Smart Nation, dan lembaga internasional
+   739→   739→    lainnya.
+   740→   740→
+   741→   741→-   Remuneration Framework: Gaji + performance bonus + long-term
+   742→   742→    incentive plan (LTIP) untuk memastikan alignment dengan visi jangka
+   743→   743→    panjang.
+   744→   744→
+   745→   745→-   Board Evaluation: Penilaian tahunan oleh pihak independen dengan
+   746→   746→    feedback 360 derajat dari seluruh stakeholder.
+   747→   747→
+   748→   748→Owner: Dewan Komisaris MEDINA CAPITAL
+   749→   749→
+   750→   750→PGA-020: Decision-Making Framework and Escalation Protocol
+   751→   751→
+   752→   752→Kerangka Pengambilan Keputusan dan Protokol Eskalasi
+   753→   753→
+   754→   754→Tujuan: Kerangka pengambilan keputusan yang jelas dan protokol eskalasi
+   755→   755→untuk respons cepat terhadap isu strategis dan operasional.
+   756→   756→
+   757→   757→Elemen Kunci:
+   758→   758→
+   759→   759→-   Decision Authority Matrix: Level 1 (Direktorat < Rp10M), Level 2
+   760→   760→    (C-Suite < Rp1T), Level 3 (CEO + Board < Rp10T), Level 4 (Dewan
+   761→   761→    Pembina > Rp10T).
+   762→   762→
+   763→   763→-   Escalation Protocol: Operasional 24 jam, Taktis 72 jam, Strategis 2
+   764→   764→    minggu, Krisis 2 jam (War Room activation).
+   765→   765→
+   766→   766→-   Consensus vs Voting: Keputusan strategis memerlukan konsensus 2/3
+   767→   767→    Dewan Pembina. Keputusan operasional melalui CEO approval.
+   768→   768→
+   769→   769→-   Emergency Protocol: National Cyber Emergency Response Plan, Business
+   770→   770→    Continuity Plan, Disaster Recovery Plan.
+   771→   771→
+   772→   772→-   Documentation: Seluruh keputusan strategis didokumentasikan dalam
+   773→   773→    Decision Register yang dapat diaudit.
+   774→   774→
+   775→   775→Owner: CEO dan CRO MEDINA CAPITAL
+   776→   776→
+   777→   777→Metrik Keberhasilan:
+   778→   778→
+   779→   779→-   Decision cycle < 7 hari level 3
+   780→   780→
+   781→   781→-   100% keputusan terdokumentasi
+   782→   782→
+   783→   783→PGA-021: Anti-Corruption and Integrity Charter
+   784→   784→
+   785→   785→Piagam Anti-Korupsi dan Integritas MEDINA
+   786→   786→
+   787→   787→Tujuan: Menetapkan standar anti-korupsi tertinggi untuk seluruh
+   788→   788→ekosistem MEDINA CAPITAL.
+   789→   789→
+   790→   790→Elemen Kunci:
+   791→   791→
+   792→   792→-   Zero Tolerance Policy: Setiap bentuk korupsi, gratifikasi, dan
+   793→   793→    conflict of interest akan ditindak tegas tanpa pengecualian.
+   794→   794→
+   795→   795→-   Whistleblower System: Sistem pelaporan anonim yang dilindungi hukum,
+   796→   796→    dengan reward bagi pelapor yang terbukti benar.
+   797→   797→
+   798→   798→-   Due Diligence: Background check untuk seluruh vendor, mitra, dan
+   799→   799→    karyawan senior. Anti-money laundering (AML) compliance.
+   800→   800→
+   801→   801→-   Gift and Hospitality Policy: Batas maksimal hadiah Rp500.000 per
+   802→   802→    kejadian. Seluruh hadiah di atas batas harus dilaporkan.
+   803→   803→
+   804→   804→-   Conflict of Interest: Deklarasi wajib tahunan untuk seluruh pejabat.
+   805→   805→    Recusal mandatory untuk keputusan terkait pihak terkait.
+   806→   806→
+   807→   807→-   Kerja sama dengan KPK dan PPATK untuk audit dan investigasi jika
+   808→   808→    diperlukan.
+   809→   809→
+   810→   810→Owner: CLO dan Internal Audit MEDINA CAPITAL
+   811→   811→
+   812→   812→Metrik Keberhasilan:
+   813→   813→
+   814→   814→-   Zero major corruption case
+   815→   815→
+   816→   816→-   Whistleblower response < 48 jam
+   817→   817→
+   818→   818→PGA-022: Stakeholder Governance and Engagement Protocol
+   819→   819→
+   820→   820→Protokol Tata Kelola dan Keterlibatan Pemangku Kepentingan
+   821→   821→
+   822→   822→Tujuan: Mekanisme tata kelola dan keterlibatan pemangku kepentingan yang
+   823→   823→terstruktur dan akuntabel.
+   824→   824→
+   825→   825→Elemen Kunci:
+   826→   826→
+   827→   827→-   Stakeholder Map: Pemerintah (Pusat/Daerah), BUMN/BUMD, Swasta,
+   828→   828→    Startup, Akademisi, Masyarakat, Investor, Mitra Global, Media.
+   829→   829→
+   830→   830→-   Engagement Model: Strategic (quarterly Dewan Ekosistem), Operational
+   831→   831→    (monthly Working Group), Community (tri-annual Forum).
+   832→   832→
+   833→   833→-   Grievance Mechanism: Sistem pengaduan multi-kanal (online, telepon,
+   834→   834→    surat) dengan SLA penyelesaian 14 hari kerja.
+   835→   835→
+   836→   836→-   Transparency Dashboard: Dashboard publik real-time yang menampilkan
+   837→   837→    progress, anggaran, dan kinerja seluruh program.
+   838→   838→
+   839→   839→-   Stakeholder Satisfaction Survey: Survei tahunan dengan target NPS
+   840→   840→    60+.
+   841→   841→
+   842→   842→Owner: CEO dan Direktur Komunikasi MEDINA CAPITAL
+   843→   843→
+   844→   844→Metrik Keberhasilan:
+   845→   845→
+   846→   846→-   Stakeholder NPS >= 60
+   847→   847→
+   848→   848→-   Grievance resolution < 14 hari
+   849→   849→
+   850→   850→PGA-023: Audit Framework and Internal Control
+   851→   851→
+   852→   852→Kerangka Audit dan Pengendalian Internal
+   853→   853→
+   854→   854→Tujuan: Kerangka audit komprehensif dan pengendalian internal yang
+   855→   855→memastikan akuntabilitas di seluruh lapisan organisasi.
+   856→   856→
+   857→   857→Elemen Kunci:
+   858→   858→
+   859→   859→-   Three Lines of Defense: Line 1 (Manajemen operasional), Line 2 (Risk
+   860→   860→    and Compliance), Line 3 (Internal Audit independen).
+   861→   861→
+   862→   862→-   Audit Types: Financial audit (tahunan), IT audit (semesteran),
+   863→   863→    compliance audit (triwulanan), performance audit (tahunan), special
+   864→   864→    investigation (ad hoc).
+   865→   865→
+   866→   866→-   Audit Standards: ISA (International Standards on Auditing), COBIT
+   867→   867→    2019, ISO 27001, NIST CSF.
+   868→   868→
+   869→   869→-   External Audit oleh Big Four atau lembaga akreditasi nasional. Hasil
+   870→   870→    dipublikasikan secara transparan.
+   871→   871→
+   872→   872→-   Follow-up Mechanism: Action plan untuk setiap temuan audit dengan
+   873→   873→    deadline maksimal 90 hari.
+   874→   874→
+   875→   875→Owner: Internal Audit dan CRO MEDINA CAPITAL
+   876→   876→
+   877→   877→Metrik Keberhasilan:
+   878→   878→
+   879→   879→-   100% program teraudit
+   880→   880→
+   881→   881→-   Temuan material resolved < 90 hari
+   882→   882→
+   883→   883→PGA-024: Regulatory Engagement and Policy Advocacy
+   884→   884→
+   885→   885→Keterlibatan Regulasi dan Advokasi Kebijakan
+   886→   886→
+   887→   887→Tujuan: Strategi keterlibatan dengan pembuat regulasi dan advokasi
+   888→   888→kebijakan yang mendukung transformasi digital nasional.
+   889→   889→
+   890→   890→Elemen Kunci:
+   891→   891→
+   892→   892→-   Regulatory Landscape: Peta regulasi terkait digital di Indonesia (UU
+   893→   893→    PDP, UU PDE, Perpres SPBE, PP SPBE, Permenkomdigi).
+   894→   894→
+   895→   895→-   Policy Advocacy Priorities: (1) UU Ekosistem Digital Nasional; (2)
+   896→   896→    Sovereign Cloud mandate; (3) Interoperability standards; (4) Digital
+   897→   897→    identity national framework; (5) AI governance regulation.
+   898→   898→
+   899→   899→-   Engagement Channels: Rapat dengar pendapat DPR, konsultasi
+   900→   900→    kementerian, technical committee, public comment, white paper
+   901→   901→    submission.
+   902→   902→
+   903→   903→-   Think Tank Role: MEDINA CAPITAL menyediakan data dan rekomendasi
+   904→   904→    kebijakan berbasis bukti kepada pemerintah.
+   905→   905→
+   906→   906→-   International Advocacy: Partisipasi dalam ITU, ASEAN Digital
+   907→   907→    Ministers, G20 Digital Economy Working Group, UN E-Government
+   908→   908→    Survey.
+   909→   909→
+   910→   910→Owner: CLO dan Direktur Government Transformation MEDINA CAPITAL
+   911→   911→
+   912→   912→Metrik Keberhasilan:
+   913→   913→
+   914→   914→-   5+ regulasi diadvokasi per tahun
+   915→   915→
+   916→   916→DOMAIN 4 | PRODUCT / SERVICE / SOLUTION
+   917→   917→
+   918→   918→Produk, Layanan & Solusi — Apa yang Kami Bangun untuk Bangsa
+   919→   919→
+   920→   920→Range: PGA-025 s/d PGA-032 | Total: 8 Dokumen
+   921→   921→
+   922→   922→PGA-025: INA GOV Super App Master Specification
+   923→   923→
+   924→   924→Spesifikasi Master INA GOV Super App
+   925→   925→
+   926→   926→Tujuan: Spesifikasi teknis dan fungsional lengkap INA GOV sebagai super
+   927→   927→app layanan publik nasional.
+   928→   928→
+   929→   929→Elemen Kunci:
+   930→   930→
+   931→   931→-   Konsep: Satu Pintu - Satu Akun - Semua Layanan. Tersedia sebagai
+   932→   932→    mobile app, web portal, call center, chatbot AI.
+   933→   933→
+   934→   934→-   Layanan: Kependudukan, Perizinan, Pajak, Kesehatan, Pendidikan,
+   935→   935→    Pekerjaan, Keuangan, Transportasi, Sosial, Kebudayaan, Pariwisata,
+   936→   936→    Pemberdayaan.
+   937→   937→
+   938→   938→-   Tech Stack: Microservices architecture, API Gateway, cloud-native,
+   939→   939→    AI-powered, blockchain traceability.
+   940→   940→
+   941→   941→-   SSO: INA GOV ID sebagai identitas digital nasional terintegrasi
+   942→   942→    dengan KK, KTP, NPWP, BPJS.
+   943→   943→
+   944→   944→-   Target: 280 juta pengguna, 99.9% uptime, response time < 2 detik,
+   945→   945→    WCAG 2.1 AA accessible.
+   946→   946→
+   947→   947→Owner: CTO dan Direktur Government Transformation
+   948→   948→
+   949→   949→Metrik Keberhasilan:
+   950→   950→
+   951→   951→-   280 juta pengguna aktif
+   952→   952→
+   953→   953→-   99.9% uptime
+   954→   954→
+   955→   955→PGA-026: Digital Identity Framework (INA GOV ID)
+   956→   956→
+   957→   957→Kerangka Identitas Digital INA GOV ID
+   958→   958→
+   959→   959→Tujuan: Kerangka identitas digital nasional terintegrasi untuk
+   960→   960→autentikasi dan otorisasi seluruh layanan pemerintah.
+   961→   961→
+   962→   962→Elemen Kunci:
+   963→   963→
+   964→   964→-   Standar: Berbasis Perpres SPBE, interoperable dengan KK, KTP
+   965→   965→    elektronik, NPWP, BPJS Kesehatan dan Ketenagakerjaan.
+   966→   966→
+   967→   967→-   Authentication: Multi-factor authentication (biometrik, OTP, PIN),
+   968→   968→    PKI infrastructure, FIDO2 compliance untuk passwordless.
+   969→   969→
+   970→   970→-   Authorization: Role-Based Access Control (RBAC), Attribute-Based
+   971→   971→    Access Control (ABAC), OAuth 2.0 dan OpenID Connect.
+   972→   972→
+   973→   973→-   Privacy by Design: Zero-knowledge proof, data minimization, consent
+   974→   974→    management sesuai UU PDP.
+   975→   975→
+   976→   976→-   Target: 280 juta akun terverifikasi pada 2030, zero identity breach.
+   977→   977→
+   978→   978→Owner: CTO dan CLO MEDINA CAPITAL
+   979→   979→
+   980→   980→Metrik Keberhasilan:
+   981→   981→
+   982→   982→-   280 juta ID terverifikasi
+   983→   983→
+   984→   984→-   Zero identity breach
+   985→   985→
+   986→   986→PGA-027: National Data Exchange Platform
+   987→   987→
+   988→   988→Platform Pertukaran Data Nasional
+   989→   989→
+   990→   990→Tujuan: Arsitektur dan spesifikasi platform pertukaran data
+   991→   991→antar-instansi pemerintah secara aman dan efisien.
+   992→   992→
+   993→   993→Elemen Kunci:
+   994→   994→
+   995→   995→-   Konsep Satu Data Indonesia: Single source of truth untuk seluruh
+   996→   996→    data pemerintah, menghilangkan silo data.
+   997→   997→
+   998→   998→-   Standar Teknis: API-first architecture, RESTful dan GraphQL,
+   999→   999→    real-time streaming (Apache Kafka), event-driven.
+  1000→  1000→
+  1001→  1001→-   Security: End-to-end encryption, data classification
+  1002→  1002→    (rahasia/terbatas/publik), comprehensive access logging.
+  1003→  1003→
+  1004→  1004→-   Data Quality: Data profiling, automated validation rules, master
+  1005→  1005→    data management, full data lineage tracking.
+  1006→  1006→
+  1007→  1007→-   Target: 100% data pemerintah terintegrasi pada 2029, API response
+  1008→  1008→    time < 500ms.
+  1009→  1009→
+  1010→  1010→Owner: Chief Data Officer MEDINA CAPITAL
+  1011→  1011→
+  1012→  1012→Metrik Keberhasilan:
+  1013→  1013→
+  1014→  1014→-   100% data pemerintah terintegrasi
+  1015→  1015→
+  1016→  1016→-   API response < 500ms
+  1017→  1017→
+  1018→  1018→PGA-028: AI and Analytics Platform
+  1019→  1019→
+  1020→  1020→Platform AI dan Analitik MEDINA
+  1021→  1021→
+  1022→  1022→Tujuan: Platform kecerdasan buatan dan analitik untuk mendukung
+  1023→  1023→keputusan berbasis data di seluruh ekosistem.
+  1024→  1024→
+  1025→  1025→Elemen Kunci:
+  1026→  1026→
+  1027→  1027→-   Capabilities: NLP untuk bahasa Indonesia, computer vision,
+  1028→  1028→    predictive analytics, recommendation engine, conversational AI
+  1029→  1029→    chatbot.
+  1030→  1030→
+  1031→  1031→-   Use Cases: Pelayanan publik cerdas, deteksi fraud anggaran, optimasi
+  1032→  1032→    alokasi sumber daya, prediksi kebutuhan layanan, personalisasi
+  1033→  1033→    layanan.
+  1034→  1034→
+  1035→  1035→-   Infrastructure: GPU clusters, sovereign AI cloud (tidak menggunakan
+  1036→  1036→    cloud asing), model registry, full MLOps pipeline.
+  1037→  1037→
+  1038→  1038→-   AI Ethics: AI ethics board, bias detection dan mitigation, model
+  1039→  1039→    explainability, human-in-the-loop untuk keputusan kritis.
+  1040→  1040→
+  1041→  1041→-   Target: 100+ AI model dalam produksi pada 2030, akurasi layanan
+  1042→  1042→    cerdas > 90%.
+  1043→  1043→
+  1044→  1044→Owner: CAIO MEDINA CAPITAL
+  1045→  1045→
+  1046→  1046→Metrik Keberhasilan:
+  1047→  1047→
+  1048→  1048→-   100+ AI model produksi
+  1049→  1049→
+  1050→  1050→-   90% akurasi layanan cerdas
+  1051→  1051→
+  1052→  1052→PGA-029: Smart City and Smart Village Solution Stack
+  1053→  1053→
+  1054→  1054→Solusi Smart City dan Smart Village
+  1055→  1055→
+  1056→  1056→Tujuan: Arsitektur solusi terintegrasi untuk mewujudkan 514
+  1057→  1057→kabupaten/kota sebagai smart city dan smart village.
+  1058→  1058→
+  1059→  1059→Elemen Kunci:
+  1060→  1060→
+  1061→  1061→-   Komponen Utama: IoT sensors network, data platform, analytics
+  1062→  1062→    dashboard, citizen mobile app, city command center.
+  1063→  1063→
+  1064→  1064→-   Vertical Solutions: Transportasi cerdas, energi terbarukan, air dan
+  1065→  1065→    limbah, keamanan publik, kesehatan, pendidikan, pertanian,
+  1066→  1066→    pariwisata.
+  1067→  1067→
+  1068→  1068→-   Smart Village: Solar-powered IoT infrastructure, e-commerce desa,
+  1069→  1069→    telemedicine, e-learning center, drone untuk pertanian.
+  1070→  1070→
+  1071→  1071→-   Standardization: Framework standar smart city level 1-5 untuk
+  1072→  1072→    konsistensi nasional. Setiap kab/kota diukur dan disertifikasi.
+  1073→  1073→
+  1074→  1074→-   Target: 50+ kota level 3+ pada 2029, 514 kab/kota minimum level 2
+  1075→  1075→    pada 2030.
+  1076→  1076→
+  1077→  1077→Owner: Direktur Smart City dan Village MEDINA CAPITAL
+  1078→  1078→
+  1079→  1079→Metrik Keberhasilan:
+  1080→  1080→
+  1081→  1081→-   514 kab/kota onboarding
+  1082→  1082→
+  1083→  1083→-   50+ kota level 3+ 2029
+  1084→  1084→
+  1085→  1085→PGA-030: Cybersecurity and National SOC
+  1086→  1086→
+  1087→  1087→Keamanan Siber dan SOC Nasional MEDINA
+  1088→  1088→
+  1089→  1089→Tujuan: Arsitektur keamanan siber nasional dan Security Operations
+  1090→  1090→Center untuk melindungi seluruh ekosistem digital.
+  1091→  1091→
+  1092→  1092→Elemen Kunci:
+  1093→  1093→
+  1094→  1094→-   Nasional SOC 24/7: Pusat operasi keamanan siber nasional dengan
+  1095→  1095→    monitoring real-time seluruh infrastruktur digital pemerintah.
+  1096→  1096→
+  1097→  1097→-   Framework: Zero Trust Architecture, NIST Cybersecurity Framework
+  1098→  1098→    2.0, ISO 27001, MITRE ATT&CK untuk threat intelligence.
+  1099→  1099→
+  1100→  1100→-   Capabilities: Threat detection dan response, digital forensics,
+  1101→  1101→    vulnerability management, red team/blue team exercise.
+  1102→  1102→
+  1103→  1103→-   Protection Layers: DDoS protection, Web Application Firewall,
+  1104→  1104→    SIEM/SOAR, endpoint protection, network micro-segmentation.
+  1105→  1105→
+  1106→  1106→-   Target: Mean Time to Detect < 15 menit, Mean Time to Respond < 1
+  1107→  1107→    jam, zero major data breach.
+  1108→  1108→
+  1109→  1109→Owner: CISO MEDINA CAPITAL
+  1110→  1110→
+  1111→  1111→Metrik Keberhasilan:
+  1112→  1112→
+  1113→  1113→-   MTTD < 15 menit
+  1114→  1114→
+  1115→  1115→-   MTTR < 1 jam
+  1116→  1116→
+  1117→  1117→-   Zero major breach
+  1118→  1118→
+  1119→  1119→PGA-031: Digital Economy and UMKM Enablement Platform
+  1120→  1120→
+  1121→  1121→Platform Pemberdayaan Ekonomi Digital dan UMKM
+  1122→  1122→
+  1123→  1123→Tujuan: Platform digital untuk mendorong pertumbuhan ekonomi digital dan
+  1124→  1124→memberdayakan 65 juta UMKM nasional.
+  1125→  1125→
+  1126→  1126→Elemen Kunci:
+  1127→  1127→
+  1128→  1128→-   Komponen: Marketplace UMKM terintegrasi, digital payment gateway,
+  1129→  1129→    business analytics dashboard, e-learning UMKM, mentoring program.
+  1130→  1130→
+  1131→  1131→-   Integrasi INA GOV: Perizinan digital, akses pembiayaan mikro, supply
+  1132→  1132→    chain management, e-procurement pemerintah.
+  1133→  1133→
+  1134→  1134→-   Target: 65 juta UMKM terdigitalisasi pada 2030, peningkatan revenue
+  1135→  1135→    rata-rata UMKM 3x lipat.
+  1136→  1136→
+  1137→  1137→-   Partnership: E-commerce platform, fintech, logistics provider,
+  1138→  1138→    payment gateway, perbankan digital.
+  1139→  1139→
+  1140→  1140→-   Program Pendampingan: Digital literacy training, business
+  1141→  1141→    certification, hackathon UMKM, startup incubation program.
+  1142→  1142→
+  1143→  1143→Owner: Direktur Digital Economy MEDINA CAPITAL
+  1144→  1144→
+  1145→  1145→Metrik Keberhasilan:
+  1146→  1146→
+  1147→  1147→-   65 juta UMKM terdigitalisasi
+  1148→  1148→
+  1149→  1149→-   Revenue UMKM naik 3x
+  1150→  1150→
+  1151→  1151→PGA-032: Cloud and Infrastructure Service Catalog
+  1152→  1152→
+  1153→  1153→Katalog Layanan Cloud dan Infrastruktur
+  1154→  1154→
+  1155→  1155→Tujuan: Katalog layanan infrastruktur cloud nasional sovereign untuk
+  1156→  1156→mendukung seluruh ekosistem digital Indonesia.
+  1157→  1157→
+  1158→  1158→Elemen Kunci:
+  1159→  1159→
+  1160→  1160→-   Sovereign Cloud: Data center di 5 lokasi strategis (Jakarta,
+  1161→  1161→    Surabaya, Batam, Makassar, Sentul), Tier III+ certification.
+  1162→  1162→
+  1163→  1163→-   Services: IaaS (compute, storage, network), PaaS (database,
+  1164→  1164→    middleware, container), SaaS (productivity, collaboration),
+  1165→  1165→    DR/backup, CDN, managed DNS.
+  1166→  1166→
+  1167→  1167→-   Green IT: Power Usage Effectiveness < 1.3, renewable energy 80%+,
+  1168→  1168→    liquid cooling, carbon-neutral operations target 2030.
+  1169→  1169→
+  1170→  1170→-   Security: Physical security multi-layer, compliance ISO 27001, SOC 2
+  1171→  1171→    Type II, 100% data residency guarantee di Indonesia.
+  1172→  1172→
+  1173→  1173→-   Target: 100% layanan pemerintah berjalan di sovereign cloud pada
+  1174→  1174→    2029.
+  1175→  1175→
+  1176→  1176→Owner: CTO MEDINA CAPITAL
+  1177→  1177→
+  1178→  1178→Metrik Keberhasilan:
+  1179→  1179→
+  1180→  1180→-   100% pemerintah di sovereign cloud
+  1181→  1181→
+  1182→  1182→-   PUE < 1.3
+  1183→  1183→
+  1184→  1184→DOMAIN 5 | OPERATIONS & DELIVERY
+  1185→  1185→
+  1186→  1186→Operasi & Pengiriman — Bagaimana Kami Menjalankan Misi
+  1187→  1187→
+  1188→  1188→Range: PGA-033 s/d PGA-040 | Total: 8 Dokumen
+  1189→  1189→
+  1190→  1190→PGA-033: National Program Management Framework
+  1191→  1191→
+  1192→  1192→Kerangka Manajemen Program Nasional
+  1193→  1193→
+  1194→  1194→Tujuan: Kerangka PMO nasional untuk mengelola seluruh program
+  1195→  1195→transformasi digital secara terintegrasi.
+  1196→  1196→
+  1197→  1197→Elemen Kunci:
+  1198→  1198→
+  1199→  1199→-   PMO Structure: PMO Nasional -> 7 PMO Regional -> 514 PMO Kab/Kota.
+  1200→  1200→    Cascade yang terstruktur dari pusat ke daerah.
+  1201→  1201→
+  1202→  1202→-   Methodology: Hybrid Agile-Waterfall, Scaled Agile Framework (SAFe)
+  1203→  1203→    untuk program besar, Kanban untuk operasional.
+  1204→  1204→
+  1205→  1205→-   Tools: Jira untuk task management, Power BI untuk executive
+  1206→  1206→    dashboard, Confluence untuk dokumentasi, MS Project untuk
+  1207→  1207→    scheduling.
+  1208→  1208→
+  1209→  1209→-   Reporting: Weekly status, monthly performance review, quarterly
+  1210→  1210→    strategic review, annual comprehensive report.
+  1211→  1211→
+  1212→  1212→-   Target: 100% program on-track, budget variance < 10%.
+  1213→  1213→
+  1214→  1214→Owner: PMO National Director MEDINA CAPITAL
+  1215→  1215→
+  1216→  1216→Metrik Keberhasilan:
+  1217→  1217→
+  1218→  1218→-   100% program on-track
+  1219→  1219→
+  1220→  1220→-   Budget variance < 10%
+  1221→  1221→
+  1222→  1222→PGA-034: Agile Delivery and DevOps Framework
+  1223→  1223→
+  1224→  1224→Kerangka Agile Delivery dan DevOps
+  1225→  1225→
+  1226→  1226→Tujuan: Standar pengembangan dan pengiriman perangkat lunak menggunakan
+  1227→  1227→Agile methodology dan DevOps practices.
+  1228→  1228→
+  1229→  1229→Elemen Kunci:
+  1230→  1230→
+  1231→  1231→-   Methodology: Scrum + Kanban hybrid, 2-week sprints, daily standup,
+  1232→  1232→    sprint review, dan retrospective.
+  1233→  1233→
+  1234→  1234→-   CI/CD Pipeline: Automated testing (unit, integration, E2E),
+  1235→  1235→    continuous integration, continuous deployment, feature flags, canary
+  1236→  1236→    releases.
+  1237→  1237→
+  1238→  1238→-   Quality Gates: Code review mandatory sebelum merge, SAST/DAST
+  1239→  1239→    scanning otomatis, performance testing, penetration testing.
+  1240→  1240→
+  1241→  1241→-   Infrastructure as Code: Terraform untuk provisioning, Ansible untuk
+  1242→  1242→    configuration, Kubernetes untuk orchestration, Helm untuk package
+  1243→  1243→    management, GitOps workflow.
+  1244→  1244→
+  1245→  1245→-   Target: Deployment frequency harian, lead time < 1 hari, change
+  1246→  1246→    failure rate < 5%, MTTR < 1 jam.
+  1247→  1247→
+  1248→  1248→Owner: CTO MEDINA CAPITAL
+  1249→  1249→
+  1250→  1250→Metrik Keberhasilan:
+  1251→  1251→
+  1252→  1252→-   Daily deployment
+  1253→  1253→
+  1254→  1254→-   Lead time < 1 hari
+  1255→  1255→
+  1256→  1256→-   Change failure < 5%
+  1257→  1257→
+  1258→  1258→PGA-035: Service Level Agreement Framework
+  1259→  1259→
+  1260→  1260→Kerangka SLA Layanan Digital MEDINA
+  1261→  1261→
+  1262→  1262→Tujuan: Standar SLA untuk seluruh layanan digital yang disediakan MEDINA
+  1263→  1263→CAPITAL kepada pemerintah dan masyarakat.
+  1264→  1264→
+  1265→  1265→Elemen Kunci:
+  1266→  1266→
+  1267→  1267→-   Tier System: Gold (kritis, 99.99% uptime, 15 min response), Silver
+  1268→  1268→    (penting, 99.9%, 30 min), Bronze (standar, 99.5%, 2 jam).
+  1269→  1269→
+  1270→  1270→-   Metrics: Availability, response time, throughput, error rate,
+  1271→  1271→    customer satisfaction score.
+  1272→  1272→
+  1273→  1273→-   Penalties: Service credits 10-30% untuk SLA breach yang berulang,
+  1274→  1274→    escalation ke Dewan Komisaris.
+  1275→  1275→
+  1276→  1276→-   Monitoring: Real-time SLA dashboard, automated alerting, monthly SLA
+  1277→  1277→    compliance report.
+  1278→  1278→
+  1279→  1279→-   Quarterly SLA review dengan stakeholder, annual benchmarking
+  1280→  1280→    terhadap standar internasional.
+  1281→  1281→
+  1282→  1282→Owner: CTO dan CRO MEDINA CAPITAL
+  1283→  1283→
+  1284→  1284→Metrik Keberhasilan:
+  1285→  1285→
+  1286→  1286→-   99.9% average availability
+  1287→  1287→
+  1288→  1288→-   SLA compliance > 98%
+  1289→  1289→
+  1290→  1290→PGA-036: Quality Assurance and Testing Strategy
+  1291→  1291→
+  1292→  1292→Strategi Quality Assurance dan Testing
+  1293→  1293→
+  1294→  1294→Tujuan: Strategi QA komprehensif untuk memastikan kualitas seluruh
+  1295→  1295→solusi digital MEDINA.
+  1296→  1296→
+  1297→  1297→Elemen Kunci:
+  1298→  1298→
+  1299→  1299→-   Testing Pyramid: Unit testing (base), integration testing, E2E
+  1300→  1300→    testing, performance testing, security testing, accessibility
+  1301→  1301→    testing.
+  1302→  1302→
+  1303→  1303→-   Automation Target: 80%+ test automation coverage, fully integrated
+  1304→  1304→    dalam CI/CD pipeline, parallel test execution.
+  1305→  1305→
+  1306→  1306→-   Performance: Load testing 2x expected peak traffic, stress testing,
+  1307→  1307→    chaos engineering untuk resiliensi.
+  1308→  1308→
+  1309→  1309→-   Security Testing: SAST, DAST, penetration testing setiap quarter,
+  1310→  1310→    bug bounty program untuk community.
+  1311→  1311→
+  1312→  1312→-   Target: Defect escape rate < 2%, customer-reported bugs < 0.1%.
+  1313→  1313→
+  1314→  1314→Owner: QA Director MEDINA CAPITAL
+  1315→  1315→
+  1316→  1316→Metrik Keberhasilan:
+  1317→  1317→
+  1318→  1318→-   80%+ test automation
+  1319→  1319→
+  1320→  1320→-   Defect escape < 2%
+  1321→  1321→
+  1322→  1322→PGA-037: Vendor and Procurement Management
+  1323→  1323→
+  1324→  1324→Manajemen Vendor dan Pengadaan MEDINA
+  1325→  1325→
+  1326→  1326→Tujuan: Kerangka pengelolaan vendor dan pengadaan untuk seluruh
+  1327→  1327→kebutuhan teknologi dan jasa ekosistem.
+  1328→  1328→
+  1329→  1329→Elemen Kunci:
+  1330→  1330→
+  1331→  1331→-   Procurement: Sesuai PP 16/2018, e-procurement wajib, competitive
+  1332→  1332→    bidding untuk >Rp200M, direct selection untuk khusus.
+  1333→  1333→
+  1334→  1334→-   Vendor Tiers: Strategic Partner (3-5 tahun), Preferred Vendor (1-3
+  1335→  1335→    tahun), Transactional Vendor (per project).
+  1336→  1336→
+  1337→  1337→-   Selection Criteria: Technical capability 40%, financial health 20%,
+  1338→  1338→    relevant experience 20%, price competitiveness 20%.
+  1339→  1339→
+  1340→  1340→-   Local Content: Minimum 40% TKDN (Tingkat Komponen Dalam Negeri)
+  1341→  1341→    untuk vendor teknologi.
+  1342→  1342→
+  1343→  1343→-   Anti Vendor Lock-in: Multi-vendor strategy, open standards
+  1344→  1344→    requirement, IP ownership oleh MEDINA.
+  1345→  1345→
+  1346→  1346→Owner: CPO dan CLO MEDINA CAPITAL
+  1347→  1347→
+  1348→  1348→Metrik Keberhasilan:
+  1349→  1349→
+  1350→  1350→-   100% procurement compliance
+  1351→  1351→
+  1352→  1352→-   Vendor satisfaction > 80%
+  1353→  1353→
+  1354→  1354→PGA-038: Change Management and Adoption Strategy
+  1355→  1355→
+  1356→  1356→Manajemen Perubahan dan Strategi Adopsi
+  1357→  1357→
+  1358→  1358→Tujuan: Strategi manajemen perubahan untuk memastikan adopsi sukses di
+  1359→  1359→seluruh lapisan pemerintah dan masyarakat.
+  1360→  1360→
+  1361→  1361→Elemen Kunci:
+  1362→  1362→
+  1363→  1363→-   Framework: ADKAR (Awareness, Desire, Knowledge, Ability,
+  1364→  1364→    Reinforcement) untuk transformasi organisasi.
+  1365→  1365→
+  1366→  1366→-   Training Program: Berjenjang untuk ASN, kepala daerah, dan
+  1367→  1367→    masyarakat umum. Online dan offline.
+  1368→  1368→
+  1369→  1369→-   Digital Champions: Minimal 1 digital champion per kementerian dan
+  1370→  1370→    kab/kota sebagai agent of change lokal.
+  1371→  1371→
+  1372→  1372→-   Communication Plan: Internal newsletter, town hall, success story
+  1373→  1373→    publication, best practice sharing antar-daerah.
+  1374→  1374→
+  1375→  1375→-   Target: 90% ASN digital literate pada 2029, 80% masyarakat
+  1376→  1376→    mengadopsi INA GOV pada 2030.
+  1377→  1377→
+  1378→  1378→Owner: CHRO dan Direktur Komunikasi MEDINA CAPITAL
+  1379→  1379→
+  1380→  1380→Metrik Keberhasilan:
+  1381→  1381→
+  1382→  1382→-   90% ASN digital literate
+  1383→  1383→
+  1384→  1384→-   80% masyarakat adopsi INA GOV
+  1385→  1385→
+  1386→  1386→PGA-039: Incident Management and Business Continuity
+  1387→  1387→
+  1388→  1388→Manajemen Insiden dan Kelangsungan Bisnis
+  1389→  1389→
+  1390→  1390→Tujuan: Protokol manajemen insiden dan kelangsungan bisnis untuk
+  1391→  1391→memastikan layanan digital tidak pernah terganggu.
+  1392→  1392→
+  1393→  1393→Elemen Kunci:
+  1394→  1394→
+  1395→  1395→-   Incident Levels: P1 kritis (seluruh layanan down, response < 15
+  1396→  1396→    menit), P2 mayor (satu layanan down, < 30 menit), P3 minor
+  1397→  1397→    (degradasi, < 2 jam), P4 informasi (pertanyaan, < 8 jam).
+  1398→  1398→
+  1399→  1399→-   BCP: Business Continuity Plan untuk setiap layanan kritis. RTO < 4
+  1400→  1400→    jam, RPO < 1 jam.
+  1401→  1401→
+  1402→  1402→-   DRP: Disaster Recovery Plan dengan multi-site active-active
+  1403→  1403→    architecture dan automated failover.
+  1404→  1404→
+  1405→  1405→-   Drill Schedule: Quarterly BCP/DRP drill, annual full-scale exercise,
+  1406→  1406→    documented lessons learned.
+  1407→  1407→
+  1408→  1408→-   Target: 99.9% overall availability, zero data loss pada disaster
+  1409→  1409→    scenario.
+  1410→  1410→
+  1411→  1411→Owner: CRO dan CTO MEDINA CAPITAL
+  1412→  1412→
+  1413→  1413→Metrik Keberhasilan:
+  1414→  1414→
+  1415→  1415→-   RTO < 4 jam
+  1416→  1416→
+  1417→  1417→-   RPO < 1 jam
+  1418→  1418→
+  1419→  1419→-   99.9% availability
+  1420→  1420→
+  1421→  1421→PGA-040: Performance Monitoring and Continuous Improvement
+  1422→  1422→
+  1423→  1423→Pemantauan Kinerja dan Perbaikan Berkelanjutan
+  1424→  1424→
+  1425→  1425→Tujuan: Sistem pemantauan kinerja dan mekanisme perbaikan berkelanjutan
+  1426→  1426→seluruh ekosistem digital nasional.
+  1427→  1427→
+  1428→  1428→Elemen Kunci:
+  1429→  1429→
+  1430→  1430→-   Dashboard: Real-time KPI dashboard untuk setiap direktorat, program,
+  1431→  1431→    dan layanan. Aksesibel oleh seluruh stakeholder.
+  1432→  1432→
+  1433→  1433→-   KPI Framework: 200+ KPI terdefinisi mencakup kinerja layanan,
+  1434→  1434→    keuangan, SDM, keamanan, dan kepuasan pengguna.
+  1435→  1435→
+  1436→  1436→-   Review Cadence: Weekly operational review, monthly performance
+  1437→  1437→    review, quarterly strategic review, annual comprehensive assessment.
+  1438→  1438→
+  1439→  1439→-   Improvement Methodology: Kaizen, PDCA cycle, sprint retrospective,
+  1440→  1440→    cross-functional lessons learned sharing.
+  1441→  1441→
+  1442→  1442→-   Benchmarking: Annual benchmarking terhadap Dubai Smart City, Saudi
+  1443→  1443→    Vision 2030, Singapore Smart Nation.
+  1444→  1444→
+  1445→  1445→-   Target: KPI improvement 10% per tahun rata-rata di seluruh
+  1446→  1446→    direktorat.
+  1447→  1447→
+  1448→  1448→Owner: PMO dan CEO MEDINA CAPITAL
+  1449→  1449→
+  1450→  1450→Metrik Keberhasilan:
+  1451→  1451→
+  1452→  1452→-   200+ KPI terdefinisi
+  1453→  1453→
+  1454→  1454→-   10% improvement per tahun
+  1455→  1455→
+  1456→  1456→DOMAIN 6 | FINANCE, RISK & CONTROL
+  1457→  1457→
+  1458→  1458→Keuangan, Risiko & Kontrol — Mengelola Kekayaan dan Ancaman
+  1459→  1459→
+  1460→  1460→Range: PGA-041 s/d PGA-048 | Total: 8 Dokumen
+  1461→  1461→
+  1462→  1462→PGA-041: Financial Masterplan and Budget Architecture
+  1463→  1463→
+  1464→  1464→Masterplan Keuangan dan Arsitektur Anggaran MEDINA
+  1465→  1465→
+  1466→  1466→Tujuan: Arsitektur keuangan komprehensif untuk mendanai seluruh
+  1467→  1467→transformasi digital nasional Indonesia.
+  1468→  1468→
+  1469→  1469→Elemen Kunci:
+  1470→  1470→
+  1471→  1471→-   Total Investasi: Rp2.000+ triliun (2026-2035). Sumber: APBN/APBD
+  1472→  1472→    30%, BUMN 20%, Swasta 30%, Multilateral 10%, Lainnya 10%.
+  1473→  1473→
+  1474→  1474→-   Budget Model: Zero-based budgeting per program, 3-year rolling
+  1475→  1475→    forecast, quarterly adjustment berdasarkan actual.
+  1476→  1476→
+  1477→  1477→-   Cost Structure: Infrastruktur 35%, Platform 25%, SDM 15%,
+  1478→  1478→    Cybersecurity 12%, R&D 8%, Operasional 5%.
+  1479→  1479→
+  1480→  1480→-   Revenue Model: Subscription pemerintah, transaction fees, data
+  1481→  1481→    licensing, certification dan training fees.
+  1482→  1482→
+  1483→  1483→-   Financial Controls: Segregation of duties, multi-signature
+  1484→  1484→    authorization >Rp1T, real-time budget monitoring.
+  1485→  1485→
+  1486→  1486→-   Target: ROI 15%+, payback period 7 tahun, EBITDA margin 20%+.
+  1487→  1487→    Reporting: monthly ke Board, quarterly ke publik.
+  1488→  1488→
+  1489→  1489→Owner: CFO MEDINA CAPITAL
+  1490→  1490→
+  1491→  1491→Metrik Keberhasilan:
+  1492→  1492→
+  1493→  1493→-   ROI 15%+
+  1494→  1494→
+  1495→  1495→-   Payback 7 tahun
+  1496→  1496→
+  1497→  1497→PGA-042: Revenue Model and Monetization Strategy
+  1498→  1498→
+  1499→  1499→Model Pendapatan dan Strategi Monetisasi MEDINA
+  1500→  1500→
+  1501→  1501→Tujuan: Model pendapatan berkelanjutan untuk memastikan kemandirian
+  1502→  1502→finansial jangka panjang ekosistem.
+  1503→  1503→
+  1504→  1504→Elemen Kunci:
+  1505→  1505→
+  1506→  1506→-   Revenue Streams: Subscription pemerintah 40%, revenue sharing
+  1507→  1507→    layanan digital 30%, investment returns 15%, certification/training
+  1508→  1508→    10%, data licensing 5%.
+  1509→  1509→
+  1510→  1510→-   Subscription Tiers: Kota besar Rp5M/bulan, kabupaten Rp2M/bulan,
+  1511→  1511→    kecamatan Rp500K/bulan berdasarkan populasi dan kompleksitas.
+  1512→  1512→
+  1513→  1513→-   Revenue Sharing: 5-15% dari transaksi digital (pajak, perizinan,
+  1514→  1514→    pembayaran) yang mengalir melalui platform MEDINA.
+  1515→  1515→
+  1516→  1516→-   Investment Returns: Portfolio investasi digital economy, startup
+  1517→  1517→    ecosystem fund, sovereign wealth fund model.
+  1518→  1518→
+  1519→  1519→-   Target: Revenue Rp500 triliun pada 2030, financial self-sufficiency
+  1520→  1520→    pada 2029.
+  1521→  1521→
+  1522→  1522→Owner: CFO dan CSO MEDINA CAPITAL
+  1523→  1523→
+  1524→  1524→Metrik Keberhasilan:
+  1525→  1525→
+  1526→  1526→-   Revenue Rp500T 2030
+  1527→  1527→
+  1528→  1528→-   Self-sufficiency 2029
+  1529→  1529→
+  1530→  1530→PGA-043: Risk Management Framework
+  1531→  1531→
+  1532→  1532→Kerangka Manajemen Risiko MEDINA
+  1533→  1533→
+  1534→  1534→Tujuan: Kerangka manajemen risiko komprehensif untuk mengidentifikasi,
+  1535→  1535→menilai, dan mitigasi seluruh risiko ekosistem.
+  1536→  1536→
+  1537→  1537→Elemen Kunci:
+  1538→  1538→
+  1539→  1539→-   Framework: ISO 31000, COSO ERM, three lines of defense model.
+  1540→  1540→
+  1541→  1541→-   Top 10 Risks: (1) Cyber attack nasional; (2) Regulatory change; (3)
+  1542→  1542→    Technology infrastructure failure; (4) Budget shortfall; (5)
+  1543→  1543→    Adoption resistance; (6) Vendor dependency; (7) Data breach; (8)
+  1544→  1544→    Political change; (9) Natural disaster; (10) Digital talent
+  1545→  1545→    shortage.
+  1546→  1546→
+  1547→  1547→-   Risk Assessment: Probability x Impact matrix (5x5), risk appetite
+  1548→  1548→    statement, risk tolerance levels per kategori.
+  1549→  1549→
+  1550→  1550→-   Mitigation: Risk register, mitigation plan untuk setiap risiko, risk
+  1551→  1551→    owner yang jelas, residual risk acceptance criteria.
+  1552→  1552→
+  1553→  1553→-   Monitoring: Monthly risk review, quarterly board risk report, annual
+  1554→  1554→    comprehensive risk assessment.
+  1555→  1555→
+  1556→  1556→Owner: CRO MEDINA CAPITAL
+  1557→  1557→
+  1558→  1558→Metrik Keberhasilan:
+  1559→  1559→
+  1560→  1560→-   Top 10 risk termitigasi
+  1561→  1561→
+  1562→  1562→-   Zero uncontrolled material risk
+  1563→  1563→
+  1564→  1564→PGA-044: Internal Control and Financial Compliance
+  1565→  1565→
+  1566→  1566→Pengendalian Internal dan Kepatuhan Keuangan
+  1567→  1567→
+  1568→  1568→Tujuan: Kerangka pengendalian internal untuk memastikan akuntabilitas
+  1569→  1569→keuangan seluruh ekosistem.
+  1570→  1570→
+  1571→  1571→Elemen Kunci:
+  1572→  1572→
+  1573→  1573→-   Standards: COBIT 2019, ISO 27001, PSAK (Indonesian GAAP), Government
+  1574→  1574→    Accounting Standards (SAP).
+  1575→  1575→
+  1576→  1576→-   Key Controls: Authorization matrix (RACI), segregation of duties,
+  1577→  1577→    bank reconciliation, fixed asset management, procurement compliance.
+  1578→  1578→
+  1579→  1579→-   Anti-Fraud: Fraud risk assessment, whistleblower system, forensic
+  1580→  1580→    audit capability, insurance coverage.
+  1581→  1581→
+  1582→  1582→-   Reporting: Monthly financial statements, quarterly management
+  1583→  1583→    report, annual audited financial statements.
+  1584→  1584→
+  1585→  1585→-   Target: Unqualified opinion dari BPK dan external auditor setiap
+  1586→  1586→    tahun.
+  1587→  1587→
+  1588→  1588→Owner: CFO dan Internal Audit MEDINA CAPITAL
+  1589→  1589→
+  1590→  1590→Metrik Keberhasilan:
+  1591→  1591→
+  1592→  1592→-   Unqualified opinion BPK
+  1593→  1593→
+  1594→  1594→-   Zero material misstatement
+  1595→  1595→
+  1596→  1596→PGA-045: Investment Strategy and Capital Allocation
+  1597→  1597→
+  1598→  1598→Strategi Investasi dan Alokasi Kapital MEDINA
+  1599→  1599→
+  1600→  1600→Tujuan: Strategi investasi untuk memaksimalkan dampak dan return seluruh
+  1601→  1601→alokasi kapital transformasi digital.
+  1602→  1602→
+  1603→  1603→Elemen Kunci:
+  1604→  1604→
+  1605→  1605→-   Portfolio Allocation: Growth 60% (platform, smart city),
+  1606→  1606→    Infrastructure 25% (cloud, DC, network), Innovation 10% (R&D,
+  1607→  1607→    startup fund), Reserve 5%.
+  1608→  1608→
+  1609→  1609→-   Investment Priorities: (1) Sovereign cloud dan data center; (2) INA
+  1610→  1610→    GOV platform development; (3) Smart city rollout; (4) Cybersecurity
+  1611→  1611→    infrastructure; (5) AI dan analytics capability.
+  1612→  1612→
+  1613→  1613→-   Funding Sources: APBN/APBD, BUMN equity, private equity, sovereign
+  1614→  1614→    bonds, multilateral loans (ADB, World Bank), green sukuk.
+  1615→  1615→
+  1616→  1616→-   Blended Finance Model: Concessional loans + commercial loans +
+  1617→  1617→    grants untuk proyek inklusif dan pro-desa.
+  1618→  1618→
+  1619→  1619→-   Target: IRR 15%+, NPV positive untuk setiap proyek, payback period <
+  1620→  1620→    7 tahun.
+  1621→  1621→
+  1622→  1622→Owner: CIO dan CFO MEDINA CAPITAL
+  1623→  1623→
+  1624→  1624→Metrik Keberhasilan:
+  1625→  1625→
+  1626→  1626→-   IRR 15%+
+  1627→  1627→
+  1628→  1628→-   NPV positive
+  1629→  1629→
+  1630→  1630→-   Payback < 7 tahun
+  1631→  1631→
+  1632→  1632→PGA-046: Funding and Partnership Financial Model
+  1633→  1633→
+  1634→  1634→Model Pendanaan dan Kemitraan Keuangan MEDINA
+  1635→  1635→
+  1636→  1636→Tujuan: Model pendanaan berkelanjutan melalui kemitraan multi-sumber
+  1637→  1637→untuk transformasi digital nasional.
+  1638→  1638→
+  1639→  1639→Elemen Kunci:
+  1640→  1640→
+  1641→  1641→-   Funding Model: Iuran anggota (pemerintah, swasta, akademisi),
+  1642→  1642→    kontrak program, hibah riset, kerja sama industri, CSR, dana abadi.
+  1643→  1643→
+  1644→  1644→-   PPP Framework: Public-Private Partnership untuk proyek infrastruktur
+  1645→  1645→    digital dengan BOT/BOO models.
+  1646→  1646→
+  1647→  1647→-   Multilateral Funding: ADB, World Bank, AIIB, Islamic Development
+  1648→  1648→    Bank untuk concessional financing.
+  1649→  1649→
+  1650→  1650→-   Sukuk: Green sukuk untuk infrastruktur digital ramah lingkungan,
+  1651→  1651→    regular sukuk untuk operasional.
+  1652→  1652→
+  1653→  1653→-   Endowment Fund: Dana abadi untuk keberlanjutan jangka panjang.
+  1654→  1654→    Target Rp100 triliun pada 2035.
+  1655→  1655→
+  1656→  1656→Owner: CFO MEDINA CAPITAL
+  1657→  1657→
+  1658→  1658→Metrik Keberhasilan:
+  1659→  1659→
+  1660→  1660→-   Funding gap < 5%
+  1661→  1661→
+  1662→  1662→-   Dana abadi Rp100T 2035
+  1663→  1663→
+  1664→  1664→PGA-047: Treasury and Cash Management
+  1665→  1665→
+  1666→  1666→Manajemen Treasury dan Kas MEDINA
+  1667→  1667→
+  1668→  1668→Tujuan: Pengelolaan treasury dan kas untuk memastikan likuiditas dan
+  1669→  1669→efisiensi keuangan ekosistem.
+  1670→  1670→
+  1671→  1671→Elemen Kunci:
+  1672→  1672→
+  1673→  1673→-   Treasury Operations: Cash pooling antar unit, short-term investment,
+  1674→  1674→    FX hedging, interest rate management.
+  1675→  1675→
+  1676→  1676→-   Banking: Multi-bank treasury platform, TMS (Treasury Management
+  1677→  1677→    System), real-time cash visibility.
+  1678→  1678→
+  1679→  1679→-   Working Capital: 3-month operating reserve minimum, dynamic cash
+  1680→  1680→    flow forecasting 12 bulan ke depan.
+  1681→  1681→
+  1682→  1682→-   Payment: Automated payment processing, multi-currency support,
+  1683→  1683→    real-time settlement.
+  1684→  1684→
+  1685→  1685→-   Controls: Dual authorization untuk pembayaran besar, segregation of
+  1686→  1686→    duties, daily bank reconciliation.
+  1687→  1687→
+  1688→  1688→-   Target: Cash conversion cycle < 30 hari, idle cash < 5%, FX exposure
+  1689→  1689→    hedged > 90%.
+  1690→  1690→
+  1691→  1691→Owner: CFO MEDINA CAPITAL
+  1692→  1692→
+  1693→  1693→Metrik Keberhasilan:
+  1694→  1694→
+  1695→  1695→-   CCC < 30 hari
+  1696→  1696→
+  1697→  1697→-   Idle cash < 5%
+  1698→  1698→
+  1699→  1699→PGA-048: ESG and Sustainability Finance
+  1700→  1700→
+  1701→  1701→Keuangan ESG dan Keberlanjutan MEDINA
+  1702→  1702→
+  1703→  1703→Tujuan: Kerangka keuangan berkelanjutan berdasarkan prinsip ESG untuk
+  1704→  1704→mendukung Net Zero Indonesia 2060.
+  1705→  1705→
+  1706→  1706→Elemen Kunci:
+  1707→  1707→
+  1708→  1708→-   ESG Framework: TCFD (Task Force on Climate-related Financial
+  1709→  1709→    Disclosures), GRI Standards, SASB, UN SDGs alignment.
+  1710→  1710→
+  1711→  1711→-   Green Finance Instruments: Green bonds untuk infrastruktur digital,
+  1712→  1712→    sustainability-linked loans, carbon credit monetization dari green
+  1713→  1713→    data center.
+  1714→  1714→
+  1715→  1715→-   Environmental Metrics: Carbon footprint tracking per data center,
+  1716→  1716→    renewable energy percentage, e-waste management, PUE monitoring.
+  1717→  1717→
+  1718→  1718→-   Social Metrics: Digital inclusion index, UMKM empowerment rate, job
+  1719→  1719→    creation, community impact score.
+  1720→  1720→
+  1721→  1721→-   Governance Metrics: Board ESG committee, ESG risk assessment,
+  1722→  1722→    stakeholder engagement, transparency reporting.
+  1723→  1723→
+  1724→  1724→-   Reporting: Annual ESG report, TCFD disclosure, GRI index,
+  1725→  1725→    third-party ESG verification.
+  1726→  1726→
+  1727→  1727→-   Target: Green rating AAA, carbon neutral operations 2030, ESG score
+  1728→  1728→    top quartile.
+  1729→  1729→
+  1730→  1730→Owner: CFO dan CSO MEDINA CAPITAL
+  1731→  1731→
+  1732→  1732→Metrik Keberhasilan:
+  1733→  1733→
+  1734→  1734→-   Carbon neutral 2030
+  1735→  1735→
+  1736→  1736→-   ESG score top quartile
+  1737→  1737→
+  1738→  1738→DOMAIN 7 | PEOPLE, CULTURE & LEADERSHIP
+  1739→  1739→
+  1740→  1740→SDM, Budaya & Kepemimpinan — Insan yang Membangun Peradaban
+  1741→  1741→
+  1742→  1742→Range: PGA-049 s/d PGA-056 | Total: 8 Dokumen
+  1743→  1743→
+  1744→  1744→PGA-049: Talent Strategy and Workforce Planning
+  1745→  1745→
+  1746→  1746→Strategi Talenta dan Perencanaan SDM
+  1747→  1747→
+  1748→  1748→Tujuan: Strategi pengelolaan talenta digital nasional untuk memastikan
+  1749→  1749→ketersediaan SDM berkualitas.
+  1750→  1750→
+  1751→  1751→Elemen Kunci:
+  1752→  1752→
+  1753→  1753→-   Talent Gap Analysis: Indonesia membutuhkan 9 juta talenta digital
+  1754→  1754→    pada 2030, saat ini hanya tersedia 3 juta. Gap 6 juta harus diisi.
+  1755→  1755→
+  1756→  1756→-   Acquisition Strategy: Campus hiring dari 50+ universitas,
+  1757→  1757→    international talent recruitment, lateral hiring dari tech
+  1758→  1758→    companies.
+  1759→  1759→
+  1760→  1760→-   Development: Leadership development program, technical certification
+  1761→  1761→    pathway, cross-functional rotation.
+  1762→  1762→
+  1763→  1763→-   Retention: Competitive compensation, equity/phantom shares, career
+  1764→  1764→    growth path, meaningful mission alignment.
+  1765→  1765→
+  1766→  1766→-   Workforce Planning: 3-year rolling forecast, skills matrix,
+  1767→  1767→    demand-supply gap analysis per direktorat.
+  1768→  1768→
+  1769→  1769→-   Target: 50.000 talenta digital MEDINA ecosystem pada 2030.
+  1770→  1770→
+  1771→  1771→Owner: CHRO MEDINA CAPITAL
+  1772→  1772→
+  1773→  1773→Metrik Keberhasilan:
+  1774→  1774→
+  1775→  1775→-   50.000 talenta digital
+  1776→  1776→
+  1777→  1777→-   Attrition < 10%
+  1778→  1778→
+  1779→  1779→PGA-050: Leadership Development Program
+  1780→  1780→
+  1781→  1781→Program Pengembangan Kepemimpinan MEDINA
+  1782→  1782→
+  1783→  1783→Tujuan: Program pengembangan kepemimpinan untuk memastikan ketersediaan
+  1784→  1784→leader di seluruh level organisasi.
+  1785→  1785→
+  1786→  1786→Elemen Kunci:
+  1787→  1787→
+  1788→  1788→-   Program Levels: (1) Emerging Leader (0-3 tahun); (2) Mid-Level
+  1789→  1789→    Leader (3-7 tahun); (3) Senior Leader (7+ tahun); (4) Executive
+  1790→  1790→    Leadership (C-Suite track).
+  1791→  1791→
+  1792→  1792→-   Curriculum: Digital leadership, strategic thinking, change
+  1793→  1793→    management, financial acumen, stakeholder management, crisis
+  1794→  1794→    leadership.
+  1795→  1795→
+  1796→  1796→-   Mentoring: Setiap leader memiliki mentor senior. Executive coaching
+  1797→  1797→    untuk C-Suite.
+  1798→  1798→
+  1799→  1799→-   Assessment: 360-degree feedback, leadership competency assessment,
+  1800→  1800→    potential assessment.
+  1801→  1801→
+  1802→  1802→-   Succession Planning: Setiap posisi kritis memiliki minimal 2
+  1803→  1803→    successors yang siap.
+  1804→  1804→
+  1805→  1805→-   Target: 100% posisi kritis memiliki succession plan pada 2028.
+  1806→  1806→
+  1807→  1807→Owner: CHRO MEDINA CAPITAL
+  1808→  1808→
+  1809→  1809→Metrik Keberhasilan:
+  1810→  1810→
+  1811→  1811→-   100% succession plan posisi kritis
+  1812→  1812→
+  1813→  1813→PGA-051: Organizational Culture Charter
+  1814→  1814→
+  1815→  1815→Piagam Budaya Organisasi MEDINA
+  1816→  1816→
+  1817→  1817→Tujuan: Menetapkan budaya organisasi yang mendukung transformasi digital
+  1818→  1818→nasional.
+  1819→  1819→
+  1820→  1820→Elemen Kunci:
+  1821→  1821→
+  1822→  1822→-   Culture Pillars: Innovation-first, data-driven, user-centric, agile,
+  1823→  1823→    collaborative, accountable, inclusive.
+  1824→  1824→
+  1825→  1825→-   Culture Code: Documented behaviors and norms yang diharapkan dari
+  1826→  1826→    setiap anggota ekosistem.
+  1827→  1827→
+  1828→  1828→-   Rituals: Weekly innovation showcase, monthly all-hands, quarterly
+  1829→  1829→    hackathon, annual MEDINA Summit.
+  1830→  1830→
+  1831→  1831→-   Recognition: Peer recognition program, innovation awards, impact
+  1832→  1832→    awards, spotlight program.
+  1833→  1833→
+  1834→  1834→-   Measurement: Annual culture survey (target 85%+ positive), Glassdoor
+  1835→  1835→    rating 4.0+.
+  1836→  1836→
+  1837→  1837→-   Anti-Culture: Toxic behaviors yang tidak diterima (silos, blame
+  1838→  1838→    culture, resistance to change, knowledge hoarding).
+  1839→  1839→
+  1840→  1840→Owner: CHRO dan CEO MEDINA CAPITAL
+  1841→  1841→
+  1842→  1842→Metrik Keberhasilan:
+  1843→  1843→
+  1844→  1844→-   Culture survey 85%+ positive
+  1845→  1845→
+  1846→  1846→PGA-052: Compensation and Benefits Framework
+  1847→  1847→
+  1848→  1848→Kerangka Kompensasi dan Tunjangan MEDINA
+  1849→  1849→
+  1850→  1850→Tujuan: Kerangka kompensasi yang kompetitif dan berkeadilan untuk
+  1851→  1851→menarik dan mempertahankan talenta terbaik.
+  1852→  1852→
+  1853→  1853→Elemen Kunci:
+  1854→  1854→
+  1855→  1855→-   Philosophy: Competitive with tech industry, equitable across levels,
+  1856→  1856→    performance-linked, mission-aligned.
+  1857→  1857→
+  1858→  1858→-   Structure: Base salary (market P50-P75), performance bonus (0-30%),
+  1859→  1859→    long-term incentive (LTIP 3-5 years).
+  1860→  1860→
+  1861→  1861→-   Benefits: Health insurance premium, education allowance,
+  1862→  1862→    professional development budget, flexible working.
+  1863→  1863→
+  1864→  1864→-   Equity: Phantom shares atau deferred compensation untuk retensi
+  1865→  1865→    jangka panjang.
+  1866→  1866→
+  1867→  1867→-   Benchmarking: Annual compensation benchmarking terhadap tech
+  1868→  1868→    companies dan government sector.
+  1869→  1869→
+  1870→  1870→Owner: CHRO dan CFO MEDINA CAPITAL
+  1871→  1871→
+  1872→  1872→Metrik Keberhasilan:
+  1873→  1873→
+  1874→  1874→-   Compa-ratio 1.0+
+  1875→  1875→
+  1876→  1876→-   Employee satisfaction > 80%
+  1877→  1877→
+  1878→  1878→PGA-053: Digital Literacy National Program
+  1879→  1879→
+  1880→  1880→Program Literasi Digital Nasional MEDINA
+  1881→  1881→
+  1882→  1882→Tujuan: Program nasional literasi digital untuk seluruh lapisan
+  1883→  1883→masyarakat Indonesia.
+  1884→  1884→
+  1885→  1885→Elemen Kunci:
+  1886→  1886→
+  1887→  1887→-   Target Audience: ASN (5 juta), UMKM (65 juta pelaku), masyarakat
+  1888→  1888→    umum (280 juta), lansia (30 juta), penyandang disabilitas (20 juta).
+  1889→  1889→
+  1890→  1890→-   Curriculum: Basic digital skills, e-government usage, cybersecurity
+  1891→  1891→    awareness, digital entrepreneurship, AI literacy.
+  1892→  1892→
+  1893→  1893→-   Delivery Channels: INA GOV learning module, community training
+  1894→  1894→    center, mobile learning app, TV/radio program.
+  1895→  1895→
+  1896→  1896→-   Partnership: Kementerian Pendidikan, komunitas digital, CSR
+  1897→  1897→    perusahaan teknologi.
+  1898→  1898→
+  1899→  1899→-   Certification: Digital competency certification yang diakui
+  1900→  1900→    nasional.
+  1901→  1901→
+  1902→  1902→-   Target: 80% masyarakat Indonesia digital literate pada 2030.
+  1903→  1903→
+  1904→  1904→Owner: Direktur Talent dan Literasi Digital MEDINA CAPITAL
+  1905→  1905→
+  1906→  1906→Metrik Keberhasilan:
+  1907→  1907→
+  1908→  1908→-   80% masyarakat digital literate
+  1909→  1909→
+  1910→  1910→-   5 juta ASN tersertifikasi
+  1911→  1911→
+  1912→  1912→PGA-054: Diversity, Equity and Inclusion Charter
+  1913→  1913→
+  1914→  1914→Piagam Keragaman, Kesetaraan dan Inklusi MEDINA
+  1915→  1915→
+  1916→  1916→Tujuan: Menetapkan komitmen DEI yang kuat untuk memastikan ekosistem
+  1917→  1917→digital nasional yang representatif.
+  1918→  1918→
+  1919→  1919→Elemen Kunci:
+  1920→  1920→
+  1921→  1921→-   Commitments: Gender balance 50:50 di leadership, 10% workforce
+  1922→  1922→    penyandang disabilitas, representasi dari seluruh provinsi.
+  1923→  1923→
+  1924→  1924→-   Inclusive Design: Seluruh produk MEDINA harus accessible (WCAG 2.1
+  1925→  1925→    AA), multi-bahasa, offline-capable.
+  1926→  1926→
+  1927→  1927→-   Anti-Discrimination: Zero tolerance untuk diskriminasi berdasarkan
+  1928→  1928→    gender, suku, agama, ras, atau status sosial.
+  1929→  1929→
+  1930→  1930→-   Pay Equity: Regular pay gap analysis dan remediation.
+  1931→  1931→
+  1932→  1932→-   Reporting: Annual DEI report dengan metrik terukur.
+  1933→  1933→
+  1934→  1934→Owner: CHRO MEDINA CAPITAL
+  1935→  1935→
+  1936→  1936→Metrik Keberhasilan:
+  1937→  1937→
+  1938→  1938→-   Gender balance 50:50 leadership
+  1939→  1939→
+  1940→  1940→-   10% disability workforce
+  1941→  1941→
+  1942→  1942→PGA-055: Knowledge Management System
+  1943→  1943→
+  1944→  1944→Sistem Manajemen Pengetahuan MEDINA
+  1945→  1945→
+  1946→  1946→Tujuan: Sistem untuk menangkap, menyimpan, dan berbagi pengetahuan di
+  1947→  1947→seluruh ekosistem.
+  1948→  1948→
+  1949→  1949→Elemen Kunci:
+  1950→  1950→
+  1951→  1951→-   Platform: Enterprise knowledge base dengan AI-powered search,
+  1952→  1952→    document management, collaborative editing.
+  1953→  1953→
+  1954→  1954→-   Content Types: Best practices, lessons learned, technical
+  1955→  1955→    documentation, policy papers, training materials.
+  1956→  1956→
+  1957→  1957→-   Knowledge Sharing: Community of practice per domain,
+  1958→  1958→    cross-functional knowledge sharing sessions, annual knowledge fair.
+  1959→  1959→
+  1960→  1960→-   IP Management: Centralized IP register, patent tracking, knowledge
+  1961→  1961→    attribution.
+  1962→  1962→
+  1963→  1963→-   Measurement: Knowledge contribution per employee, search success
+  1964→  1964→    rate, knowledge reuse rate.
+  1965→  1965→
+  1966→  1966→Owner: CHRO dan CAIO MEDINA CAPITAL
+  1967→  1967→
+  1968→  1968→Metrik Keberhasilan:
+  1969→  1969→
+  1970→  1970→-   Knowledge contribution > 2/employee/month
+  1971→  1971→
+  1972→  1972→PGA-056: Employee Wellness and Resilience Program
+  1973→  1973→
+  1974→  1974→Program Kesejahteraan dan Resiliensi Karyawan
+  1975→  1975→
+  1976→  1976→Tujuan: Program kesejahteraan karyawan untuk memastikan produktivitas
+  1977→  1977→dan keberlanjutan SDM.
+  1978→  1978→
+  1979→  1979→Elemen Kunci:
+  1980→  1980→
+  1981→  1981→-   Mental Health: EAP (Employee Assistance Program), counseling
+  1982→  1982→    services, mental health awareness training.
+  1983→  1983→
+  1984→  1984→-   Work-Life Balance: Flexible working arrangements, remote work
+  1985→  1985→    policy, compressed work week option.
+  1986→  1986→
+  1987→  1987→-   Physical Wellness: Gym membership subsidy, health screening,
+  1988→  1988→    ergonomic workspace, sports activities.
+  1989→  1989→
+  1990→  1990→-   Financial Wellness: Financial literacy program, soft loan facility,
+  1991→  1991→    retirement planning.
+  1992→  1992→
+  1993→  1993→-   Resilience Training: Stress management, crisis coping, burnout
+  1994→  1994→    prevention.
+  1995→  1995→
+  1996→  1996→Owner: CHRO MEDINA CAPITAL
+  1997→  1997→
+  1998→  1998→Metrik Keberhasilan:
+  1999→  1999→
+  2000→  2000→-   Employee wellbeing score > 80%
+
+[showing lines 1-2000 of 2002; use offset=2001 with limit to continue reading]
