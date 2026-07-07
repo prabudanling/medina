@@ -6,6 +6,9 @@ import { SectionHeader } from "./section-header";
 import { Icon } from "./icon";
 
 export function Stakeholders() {
+  // Split slogan into words for word-by-word staggered reveal
+  const sloganWords = ["Satu", "Ekosistem", "·", "Satu", "Data", "·", "Satu", "Portal", "·", "Satu", "Indonesia", "Digital"];
+
   return (
     <section id="stakeholders" className="relative scroll-mt-nav py-24 md:py-32 bg-medina-cream overflow-hidden">
       <div className="absolute inset-0 bg-dots-navy opacity-40" />
@@ -27,10 +30,15 @@ export function Stakeholders() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.5, delay: i * 0.07 }}
-              className="group text-center rounded-2xl border border-navy/10 bg-white p-5 hover:border-gold/40 hover:shadow-lg transition-all"
+              className={`group relative text-center rounded-2xl border border-navy/10 bg-white p-5 overflow-hidden executive-card glow-on-hover gradient-overlay-gold hover:border-gold/40 hover:shadow-lg`}
             >
-              <div className="mx-auto h-14 w-14 rounded-2xl bg-navy/5 group-hover:bg-gradient-to-br group-hover:from-navy group-hover:to-navy-deep flex items-center justify-center text-navy group-hover:text-gold transition-all mb-3">
-                <Icon name={s.icon} className="h-7 w-7" />
+              {/* Icon wrapper with hover color-flip + scale + bounce */}
+              <div className="icon-bounce-hover relative mb-3 inline-block">
+                {/* Gold glow behind icon on hover */}
+                <div className="absolute inset-0 rounded-2xl bg-gold/30 blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                <div className="icon-bounce-target relative mx-auto h-14 w-14 rounded-2xl bg-navy/5 flex items-center justify-center text-navy transition-all duration-500 group-hover:bg-gradient-to-br group-hover:from-navy group-hover:to-navy-deep group-hover:text-gold group-hover:scale-110">
+                  <Icon name={s.icon} className="h-7 w-7" />
+                </div>
               </div>
               <h3 className="font-display font-bold text-navy text-sm leading-tight">{s.name}</h3>
               <p className="text-[11px] text-text-secondary mt-1.5 leading-relaxed">{s.desc}</p>
@@ -46,7 +54,7 @@ export function Stakeholders() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-60px" }}
             transition={{ duration: 0.5 }}
-            className="rounded-2xl border border-navy/10 bg-white p-6 sm:p-8 shadow-sm"
+            className="group relative rounded-2xl border border-navy/10 bg-white p-6 sm:p-8 shadow-sm executive-card glow-on-hover overflow-hidden"
           >
             <div className="inline-flex items-center gap-2 rounded-full bg-navy/8 px-3 py-1 text-xs font-bold uppercase tracking-wider text-navy mb-4">
               Prinsip Pelaksanaan
@@ -58,11 +66,11 @@ export function Stakeholders() {
                   key={p.name}
                   initial={{ opacity: 0, x: -20 }}
                   whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
+                  viewport={{ once: true, margin: "-60px" }}
                   transition={{ delay: i * 0.08 }}
-                  className="flex items-start gap-3"
+                  className="icon-bounce-hover flex items-start gap-3 group/p"
                 >
-                  <div className="flex-shrink-0 h-10 w-10 rounded-xl bg-gradient-to-br from-gold/15 to-gold/5 border border-gold/25 flex items-center justify-center text-gold-dark">
+                  <div className="icon-bounce-target flex-shrink-0 h-10 w-10 rounded-xl bg-gradient-to-br from-gold/15 to-gold/5 border border-gold/25 flex items-center justify-center text-gold-dark transition-all duration-500 group-hover/p:scale-110 group-hover/p:rotate-6">
                     <Icon name={p.icon} className="h-5 w-5" />
                   </div>
                   <div className="flex-1">
@@ -80,7 +88,7 @@ export function Stakeholders() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-60px" }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="rounded-2xl border border-navy/10 bg-white p-6 sm:p-8 shadow-sm"
+            className="relative rounded-2xl border border-navy/10 bg-white p-6 sm:p-8 shadow-sm overflow-hidden"
           >
             <div className="inline-flex items-center gap-2 rounded-full bg-gold/15 px-3 py-1 text-xs font-bold uppercase tracking-wider text-gold-dark mb-4">
               Model Pendanaan
@@ -92,11 +100,11 @@ export function Stakeholders() {
                   key={f.source}
                   initial={{ opacity: 0, scale: 0.95 }}
                   whileInView={{ opacity: 1, scale: 1 }}
-                  viewport={{ once: true }}
+                  viewport={{ once: true, margin: "-60px" }}
                   transition={{ delay: i * 0.06 }}
-                  className="rounded-xl border border-navy/8 bg-surface-alt p-4 hover:border-gold/30 transition-colors"
+                  className="group relative rounded-xl border border-navy/8 bg-surface-alt p-4 overflow-hidden executive-card tilt-hover gradient-overlay-gold hover:border-gold/30"
                 >
-                  <div className="h-9 w-9 rounded-lg bg-navy/5 flex items-center justify-center text-navy mb-2">
+                  <div className="h-9 w-9 rounded-lg bg-navy/5 flex items-center justify-center text-navy mb-2 transition-all duration-500 group-hover:bg-navy group-hover:text-gold group-hover:scale-[1.15]">
                     <Icon name={f.icon} className="h-4.5 w-4.5" />
                   </div>
                   <h4 className="font-semibold text-navy text-xs leading-tight">{f.source}</h4>
@@ -114,16 +122,41 @@ export function Stakeholders() {
           viewport={{ once: true, margin: "-60px" }}
           className="mt-12 text-center"
         >
-          <div className="inline-block rounded-3xl bg-navy-accent px-10 py-8 gold-border-glow-strong overflow-hidden relative">
+          <div className="animate-border-flow inline-block rounded-3xl bg-navy-accent px-10 py-8 gold-border-glow-strong overflow-hidden relative">
+            {/* Floating gold orbs */}
+            <div className="animate-orb-drift absolute -top-8 -left-6 h-32 w-32 rounded-full bg-gold/20 blur-3xl pointer-events-none" />
+            <div className="animate-orb-drift absolute -bottom-10 right-0 h-40 w-40 rounded-full bg-gold/15 blur-3xl pointer-events-none" style={{ animationDelay: "3s" }} />
+            <div className="animate-orb-drift absolute top-1/2 left-1/3 h-24 w-24 rounded-full bg-gold/12 blur-3xl pointer-events-none" style={{ animationDelay: "6s" }} />
             <div className="absolute inset-0 bg-grid-gold opacity-15" />
             <div className="relative">
-              <div className="font-display text-2xl sm:text-3xl font-bold text-white">
-                Satu Ekosistem · Satu Data ·{" "}
-                <span className="gold-shimmer">Satu Portal</span> · Satu Indonesia Digital
+              {/* Word-by-word staggered reveal of slogan */}
+              <div className="font-display text-2xl sm:text-3xl font-bold text-white flex flex-wrap justify-center gap-x-2">
+                {sloganWords.map((word, i) => {
+                  const isPortal = word === "Portal";
+                  return (
+                    <motion.span
+                      key={`${word}-${i}`}
+                      initial={{ opacity: 0, y: 12 }}
+                      whileInView={{ opacity: 1, y: 0 }}
+                      viewport={{ once: true, margin: "-60px" }}
+                      transition={{ delay: 0.2 + i * 0.12, duration: 0.4 }}
+                      className={isPortal ? "gold-shimmer animate-text-gradient" : undefined}
+                    >
+                      {word}
+                    </motion.span>
+                  );
+                })}
               </div>
-              <div className="mt-3 text-sm font-bold text-gold uppercase tracking-widest">
+              <motion.div
+                initial={{ opacity: 0, y: 10 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-60px" }}
+                transition={{ delay: 0.2 + sloganWords.length * 0.12 + 0.2, duration: 0.4 }}
+                className="mt-3 text-sm font-bold text-gold uppercase tracking-widest inline-flex items-center gap-2"
+              >
+                <span className="animate-dot-blink inline-block h-2 w-2 rounded-full bg-gold" />
                 #IndonesiaDigitalMaju
-              </div>
+              </motion.div>
             </div>
           </div>
         </motion.div>

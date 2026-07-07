@@ -11,6 +11,7 @@ import { cn } from "@/lib/utils";
 export function DomainsExplorer() {
   const [search, setSearch] = useState("");
   const [expandedDomain, setExpandedDomain] = useState<number | null>(null);
+  const [searchFocused, setSearchFocused] = useState(false);
 
   const filteredDomains = useMemo(() => {
     if (!search.trim()) return DOMAINS;
@@ -35,6 +36,11 @@ export function DomainsExplorer() {
 
   const totalDocs = DOMAINS.reduce((sum, d) => sum + d.pgaDocs.length, 0);
 
+  const stats = [
+    { icon: Layers, value: "20", label: "Domain" },
+    { icon: FileText, value: String(totalDocs), label: "Dokumen PGA" },
+  ];
+
   return (
     <section id="domains" className="relative scroll-mt-nav py-24 md:py-32 bg-medina-cream overflow-hidden">
       <div className="absolute inset-0 bg-dots-navy opacity-40" />
@@ -47,30 +53,37 @@ export function DomainsExplorer() {
           description="Dari identitas peradaban hingga sistem hukum, dari visi strategis hingga keamanan siber. 20 Domain strategis dijabarkan ke dalam 165 dokumen Policy, Governance & Architecture — masing-masing dengan tujuan, elemen kunci, owner, dan metrik keberhasilan terukur."
         />
 
-        {/* Stats bar */}
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-60px" }}
-          className="mt-10 flex flex-wrap items-center justify-center gap-4 sm:gap-8"
-        >
-          <div className="flex items-center gap-2 rounded-full border border-navy/15 bg-white px-5 py-2 shadow-sm">
-            <Layers className="h-4 w-4 text-gold-dark" />
-            <span className="font-display font-bold text-navy text-lg">20</span>
-            <span className="text-sm text-text-secondary">Domain</span>
-          </div>
-          <div className="flex items-center gap-2 rounded-full border border-navy/15 bg-white px-5 py-2 shadow-sm">
-            <FileText className="h-4 w-4 text-gold-dark" />
-            <span className="font-display font-bold text-navy text-lg">{totalDocs}</span>
-            <span className="text-sm text-text-secondary">Dokumen PGA</span>
-          </div>
-          <div className="flex items-center gap-2 rounded-full border border-gold/30 bg-gold/10 px-5 py-2">
-            <span className="text-gold-dark">●</span>
+        {/* Stats bar — staggered slide-up entrance + dot blink on Status Final */}
+        <div className="mt-10 flex flex-wrap items-center justify-center gap-4 sm:gap-8">
+          {stats.map((stat, i) => (
+            <motion.div
+              key={stat.label}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ duration: 0.5, delay: i * 0.12 }}
+              className="flex items-center gap-2 rounded-full border border-navy/15 bg-white px-5 py-2 shadow-sm executive-card glow-on-hover"
+            >
+              <stat.icon className="h-4 w-4 text-gold-dark" />
+              <span className="font-display font-bold text-navy text-lg">{stat.value}</span>
+              <span className="text-sm text-text-secondary">{stat.label}</span>
+            </motion.div>
+          ))}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-60px" }}
+            transition={{ duration: 0.5, delay: 0.36 }}
+            className="flex items-center gap-2 rounded-full border border-gold/30 bg-gold/10 px-5 py-2"
+          >
+            <span className="relative flex h-2.5 w-2.5 items-center justify-center">
+              <span className="animate-dot-blink h-2.5 w-2.5 rounded-full bg-gold-dark" />
+            </span>
             <span className="text-sm font-semibold text-gold-dark">Status Final — Ready for Implementation</span>
-          </div>
-        </motion.div>
+          </motion.div>
+        </div>
 
-        {/* Search bar */}
+        {/* Search bar — focus gold glow + subtle scale-up + glow-on-hover */}
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -78,19 +91,38 @@ export function DomainsExplorer() {
           transition={{ delay: 0.1 }}
           className="mt-8 max-w-2xl mx-auto"
         >
-          <div className="relative">
-            <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 text-text-muted" />
-            <input
-              type="text"
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-              placeholder="Cari domain, dokumen PGA, atau owner..."
-              className="w-full rounded-full border border-navy/15 bg-white pl-12 pr-12 py-3.5 text-sm text-navy placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-gold/40 focus:border-gold/40 shadow-sm"
+          <div
+            className={cn(
+              "relative transition-transform duration-300",
+              searchFocused && "scale-[1.015]"
+            )}
+          >
+            <Search
+              className={cn(
+                "absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 transition-colors duration-300 z-10",
+                searchFocused ? "text-gold-dark" : "text-text-muted"
+              )}
             />
+            <div className="relative glow-on-hover rounded-full">
+              <input
+                type="text"
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                onFocus={() => setSearchFocused(true)}
+                onBlur={() => setSearchFocused(false)}
+                placeholder="Cari domain, dokumen PGA, atau owner..."
+                className={cn(
+                  "w-full rounded-full border bg-white pl-12 pr-12 py-3.5 text-sm text-navy placeholder:text-text-muted outline-none transition-all duration-300 shadow-sm",
+                  searchFocused
+                    ? "border-gold/60 ring-2 ring-gold/30 shadow-md shadow-gold/10"
+                    : "border-navy/15 hover:border-gold/30"
+                )}
+              />
+            </div>
             {search && (
               <button
                 onClick={() => setSearch("")}
-                className="absolute right-4 top-1/2 -translate-y-1/2 text-text-muted hover:text-navy"
+                className="absolute right-4 top-1/2 -translate-y-1/2 text-text-muted hover:text-navy transition-colors z-10"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -157,7 +189,7 @@ function DomainCard({
       viewport={{ once: true, margin: "-40px" }}
       transition={{ duration: 0.4, delay: (index % 4) * 0.06 }}
       className={cn(
-        "group relative rounded-2xl border bg-white overflow-hidden transition-all shadow-sm",
+        "group relative rounded-2xl border bg-white overflow-hidden executive-card glow-on-hover gradient-overlay-gold",
         isExpanded
           ? "border-gold/50 shadow-2xl shadow-navy/10 sm:col-span-2 lg:col-span-3 xl:col-span-4"
           : "border-navy/10 hover:border-gold/40 hover:shadow-xl hover:shadow-navy/5"
@@ -166,12 +198,21 @@ function DomainCard({
       {/* Card header */}
       <button onClick={onToggle} className="w-full text-left p-5">
         <div className="flex items-start gap-4">
-          <div className="relative flex-shrink-0">
-            <div className={cn("h-14 w-14 rounded-xl bg-gradient-to-br flex items-center justify-center text-white shadow-lg", domain.color)}>
+          <div className="relative flex-shrink-0 icon-bounce-hover">
+            <div
+              className={cn(
+                "h-14 w-14 rounded-xl bg-gradient-to-br flex items-center justify-center text-white shadow-lg transition-transform duration-300 group-hover:scale-110 icon-bounce-target",
+                domain.color
+              )}
+            >
               <Icon name={domain.icon} className="h-7 w-7" />
             </div>
-            <div className="absolute -top-2 -right-2 h-6 w-6 rounded-full bg-gold text-navy-deep text-[10px] font-bold flex items-center justify-center shadow-md">
-              {domain.number}
+            {/* Gold number badge — pulses on card hover */}
+            <div className="absolute -top-2 -right-2 h-6 w-6">
+              <span className="absolute inset-0 rounded-full bg-gold opacity-60 group-hover:animate-ping" />
+              <span className="relative h-6 w-6 rounded-full bg-gold text-navy-deep text-[10px] font-bold flex items-center justify-center shadow-md transition-transform duration-300 group-hover:scale-110">
+                {domain.number}
+              </span>
             </div>
           </div>
           <div className="flex-1 min-w-0">
@@ -179,12 +220,18 @@ function DomainCard({
               <h3 className="font-display font-bold text-navy text-base leading-tight">
                 {domain.name}
               </h3>
-              <ChevronDown
-                className={cn(
-                  "h-4 w-4 text-text-muted transition-transform flex-shrink-0",
-                  isExpanded && "rotate-180 text-gold-dark"
-                )}
-              />
+              <motion.div
+                animate={{ rotate: isExpanded ? 180 : 0 }}
+                transition={{ type: "spring", stiffness: 300, damping: 20 }}
+                className="flex-shrink-0"
+              >
+                <ChevronDown
+                  className={cn(
+                    "h-4 w-4 transition-colors",
+                    isExpanded ? "text-gold-dark" : "text-text-muted"
+                  )}
+                />
+              </motion.div>
             </div>
             <p className="text-xs text-text-secondary mt-0.5">{domain.nameId}</p>
             <p className="text-[11px] text-text-muted mt-2 leading-relaxed line-clamp-2">{domain.tagline}</p>
@@ -219,10 +266,10 @@ function DomainCard({
                     initial={{ opacity: 0, y: 10 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: docIdx * 0.03 }}
-                    className="group/doc rounded-xl border border-navy/8 bg-surface-alt p-4 hover:border-gold/40 hover:bg-gold/5 transition-all"
+                    className="group/doc relative rounded-xl border border-navy/8 bg-surface-alt p-4 executive-card glow-on-hover gradient-overlay-gold overflow-hidden hover:border-gold/40 hover:bg-gold/5"
                   >
                     <div className="flex items-center justify-between mb-2">
-                      <span className="inline-flex items-center gap-1.5 rounded-md bg-navy px-2 py-0.5 text-[10px] font-bold text-gold">
+                      <span className="inline-flex items-center gap-1.5 rounded-md bg-navy px-2 py-0.5 text-[10px] font-bold text-gold transition-all duration-300 group-hover/doc:shadow-md group-hover/doc:shadow-gold/40">
                         <FileText className="h-3 w-3" />
                         {doc.id}
                       </span>
@@ -258,7 +305,10 @@ function Highlight({ text, query }: { text: string; query: string }) {
     <>
       {parts.map((part, i) =>
         part.toLowerCase() === query.toLowerCase() ? (
-          <mark key={i} className="bg-gold/30 text-navy rounded px-0.5">
+          <mark
+            key={i}
+            className="relative inline-block bg-gold/40 text-navy rounded px-0.5 animate-pulse"
+          >
             {part}
           </mark>
         ) : (
