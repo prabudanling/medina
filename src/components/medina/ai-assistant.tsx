@@ -86,7 +86,7 @@ export function AIAssistant() {
 
   return (
     <>
-      {/* Floating button */}
+      {/* Floating button — navy with gold icon (AA: gold on navy = 6.88:1) */}
       <motion.button
         initial={{ scale: 0, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
@@ -94,7 +94,7 @@ export function AIAssistant() {
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
         onClick={() => setOpen(!open)}
-        className="fixed bottom-6 right-6 z-50 group flex h-14 w-14 sm:h-16 sm:w-16 items-center justify-center rounded-full bg-gradient-to-br from-gold via-gold-light to-gold-dark shadow-2xl shadow-gold/30 hover:shadow-gold/50 transition-shadow"
+        className="fixed bottom-6 right-6 z-50 group flex h-14 w-14 sm:h-16 sm:w-16 items-center justify-center rounded-full bg-gradient-to-br from-navy to-navy-deep shadow-2xl shadow-navy/30 hover:shadow-navy/50 transition-shadow border-2 border-gold/40"
         aria-label="AI Assistant"
       >
         {!open && (
@@ -111,7 +111,7 @@ export function AIAssistant() {
               animate={{ rotate: 0, opacity: 1 }}
               exit={{ rotate: 90, opacity: 0 }}
             >
-              <X className="h-6 w-6 text-navy-deep" />
+              <X className="h-6 w-6 text-gold" />
             </motion.div>
           ) : (
             <motion.div
@@ -120,7 +120,7 @@ export function AIAssistant() {
               animate={{ rotate: 0, opacity: 1 }}
               exit={{ rotate: -90, opacity: 0 }}
             >
-              <MessageSquare className="h-6 w-6 text-navy-deep" />
+              <MessageSquare className="h-6 w-6 text-gold" />
             </motion.div>
           )}
         </AnimatePresence>
@@ -134,13 +134,13 @@ export function AIAssistant() {
           transition={{ delay: 2.5 }}
           className="fixed bottom-8 right-24 z-40 hidden sm:block pointer-events-none"
         >
-          <div className="rounded-full bg-navy-deep border border-gold/30 px-3 py-1.5 text-xs font-medium text-gold shadow-lg">
+          <div className="rounded-full bg-white border border-gold/40 px-3 py-1.5 text-xs font-bold text-navy shadow-lg">
             Tanya INA GOV AI ✨
           </div>
         </motion.div>
       )}
 
-      {/* Chat panel */}
+      {/* Chat panel — Navy background (dark element, white/gold text = AA compliant) */}
       <AnimatePresence>
         {open && (
           <motion.div
@@ -148,11 +148,11 @@ export function AIAssistant() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.95 }}
             transition={{ duration: 0.25 }}
-            className="fixed bottom-24 right-4 left-4 sm:left-auto sm:bottom-24 sm:right-6 z-50 w-auto sm:w-[420px] h-[600px] max-h-[75vh] rounded-3xl bg-sovereign-navy border border-gold/25 shadow-2xl shadow-black/50 overflow-hidden flex flex-col"
+            className="fixed bottom-24 right-4 left-4 sm:left-auto sm:bottom-24 sm:right-6 z-50 w-auto sm:w-[420px] h-[600px] max-h-[75vh] rounded-3xl bg-navy-accent border-2 border-gold/30 shadow-2xl shadow-black/40 overflow-hidden flex flex-col"
           >
             {/* Header */}
             <div className="relative flex items-center gap-3 p-4 border-b border-gold/20 bg-navy-deep/60">
-              <div className="absolute inset-0 bg-grid-navy opacity-30" />
+              <div className="absolute inset-0 bg-grid-gold opacity-20" />
               <div className="relative flex items-center gap-3">
                 <div className="relative h-10 w-10 rounded-xl bg-gradient-to-br from-gold to-gold-dark flex items-center justify-center shadow-lg">
                   <Bot className="h-5.5 w-5.5 text-navy-deep" />
@@ -174,7 +174,7 @@ export function AIAssistant() {
             {/* Messages */}
             <div
               ref={scrollRef}
-              className="flex-1 overflow-y-auto p-4 space-y-4 bg-navy-deep/30"
+              className="flex-1 overflow-y-auto p-4 space-y-4"
             >
               {messages.map((msg, i) => (
                 <motion.div
@@ -190,7 +190,7 @@ export function AIAssistant() {
                     className={cn(
                       "flex-shrink-0 h-8 w-8 rounded-lg flex items-center justify-center",
                       msg.role === "user"
-                        ? "bg-digital/20 text-digital"
+                        ? "bg-digital/30 text-gold-light"
                         : "bg-gradient-to-br from-gold to-gold-dark text-navy-deep"
                     )}
                   >
@@ -200,8 +200,8 @@ export function AIAssistant() {
                     className={cn(
                       "max-w-[80%] rounded-2xl px-3.5 py-2.5 text-sm leading-relaxed",
                       msg.role === "user"
-                        ? "bg-digital/20 text-white rounded-tr-sm"
-                        : "glass-navy text-white/90 rounded-tl-sm gold-border-glow"
+                        ? "bg-digital/25 text-white rounded-tr-sm"
+                        : "glass-navy text-white/90 rounded-tl-sm border border-gold/15"
                     )}
                   >
                     <MessageContent content={msg.content} />
@@ -218,8 +218,8 @@ export function AIAssistant() {
                   <div className="flex-shrink-0 h-8 w-8 rounded-lg bg-gradient-to-br from-gold to-gold-dark flex items-center justify-center text-navy-deep">
                     <Bot className="h-4 w-4" />
                   </div>
-                  <div className="glass-navy rounded-2xl rounded-tl-sm px-4 py-3 gold-border-glow">
-                    <div className="flex items-center gap-2 text-white/60 text-xs">
+                  <div className="glass-navy rounded-2xl rounded-tl-sm px-4 py-3 border border-gold/15">
+                    <div className="flex items-center gap-2 text-white/70 text-xs">
                       <Loader2 className="h-3.5 w-3.5 animate-spin" />
                       INA GOV AI sedang berpikir...
                     </div>
@@ -235,7 +235,7 @@ export function AIAssistant() {
                   transition={{ delay: 0.3 }}
                   className="pt-2"
                 >
-                  <div className="text-[10px] font-semibold uppercase tracking-wider text-gold/60 mb-2 px-1">
+                  <div className="text-[10px] font-semibold uppercase tracking-wider text-gold/70 mb-2 px-1">
                     Pertanyaan populer
                   </div>
                   <div className="flex flex-wrap gap-2">
@@ -243,7 +243,7 @@ export function AIAssistant() {
                       <button
                         key={q}
                         onClick={() => sendMessage(q)}
-                        className="rounded-full border border-gold/25 bg-gold/5 px-3 py-1.5 text-[11px] text-gold/90 hover:bg-gold/15 hover:border-gold/40 transition-colors text-left"
+                        className="rounded-full border border-gold/30 bg-gold/10 px-3 py-1.5 text-[11px] text-gold-light hover:bg-gold/20 hover:border-gold/50 transition-colors text-left"
                       >
                         {q}
                       </button>
@@ -255,7 +255,7 @@ export function AIAssistant() {
 
             {/* Input */}
             <form onSubmit={handleSubmit} className="p-3 border-t border-gold/20 bg-navy-deep/60">
-              <div className="flex items-center gap-2 rounded-full bg-white/5 border border-white/10 pl-4 pr-1.5 py-1.5 focus-within:border-gold/40 transition-colors">
+              <div className="flex items-center gap-2 rounded-full bg-white/8 border border-gold/20 pl-4 pr-1.5 py-1.5 focus-within:border-gold/50 transition-colors">
                 <input
                   ref={inputRef}
                   type="text"
@@ -273,7 +273,7 @@ export function AIAssistant() {
                   {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" />}
                 </button>
               </div>
-              <p className="text-center text-[9px] text-white/30 mt-1.5">
+              <p className="text-center text-[9px] text-white/40 mt-1.5">
                 INA GOV AI · Demonstrasi AI Government MEDINA CAPITAL
               </p>
             </form>

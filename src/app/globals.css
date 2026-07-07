@@ -3,6 +3,11 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* ═══════════════════════════════════════════════════════════════
+   MEDINA CAPITAL — LIGHT THEME COLOR SYSTEM
+   WCAG 2.1 AA/AAA Compliant · Navy & Gold Sovereign Brand
+   ═══════════════════════════════════════════════════════════════ */
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -47,6 +52,9 @@
   --color-gold-dark: var(--gold-dark);
   --color-sovereign: var(--sovereign);
   --color-digital: var(--digital);
+  --color-surface-alt: var(--surface-alt);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -54,90 +62,105 @@
 }
 
 :root {
-  --radius: 0.625rem;
-  /* MEDINA CAPITAL Brand Palette — Navy & Gold Sovereign Theme */
-  --navy: #0A2463;
-  --navy-deep: #061539;
-  --navy-light: #1B3B8C;
-  --gold: #D4AF37;
-  --gold-light: #F0D77B;
-  --gold-dark: #A8862A;
+  --radius: 0.75rem;
+
+  /* ── MEDINA Brand Palette ── */
+  --navy: #0A2463;           /* Primary brand navy — text & buttons */
+  --navy-deep: #061539;      /* Hover/active darker navy */
+  --navy-light: #1B3B8C;     /* Lighter navy for subtle accents */
+  --gold: #D4AF37;           /* Accent gold — DECORATION ONLY on light */
+  --gold-light: #E8C766;     /* Lighter gold for gradients */
+  --gold-dark: #8B6914;      /* Dark gold — SAFE for text on light bg */
   --sovereign: #0A1E3A;
   --digital: #1E50BC;
 
-  --background: #FAFAF7;
-  --foreground: #0A1E3A;
+  /* ── Light Theme Neutrals (4 levels) ── */
+  --background: #FAF8F2;     /* Warm cream page background */
+  --surface-alt: #F3EFE3;    /* Alternate section / subtle surface */
+  --foreground: #0A2463;     /* Text primary = navy (14.3:1 on white) */
+  --text-secondary: #3D4A5C; /* Text secondary (9.1:1 on white) */
+  --text-muted: #6B7280;     /* Muted text (4.8:1 on white) */
+
+  /* ── shadcn token mapping ── */
   --card: #FFFFFF;
-  --card-foreground: #0A1E3A;
+  --card-foreground: #0A2463;
   --popover: #FFFFFF;
-  --popover-foreground: #0A1E3A;
+  --popover-foreground: #0A2463;
   --primary: #0A2463;
-  --primary-foreground: #F0D77B;
-  --secondary: #F3F1EA;
-  --secondary-foreground: #0A1E3A;
-  --muted: #F3F1EA;
-  --muted-foreground: #5A6478;
+  --primary-foreground: #FAF8F2;
+  --secondary: #F3EFE3;
+  --secondary-foreground: #0A2463;
+  --muted: #F3EFE3;
+  --muted-foreground: #6B7280;
   --accent: #0A2463;
-  --accent-foreground: #D4AF37;
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: #E5E0D5;
-  --input: #E5E0D5;
-  --ring: #D4AF37;
-  --chart-1: #0A2463;
-  --chart-2: #D4AF37;
-  --chart-3: #1E50BC;
-  --chart-4: #2E8B57;
-  --chart-5: #A8862A;
-  --sidebar: #0A1E3A;
-  --sidebar-foreground: #FAFAF7;
-  --sidebar-primary: #D4AF37;
-  --sidebar-primary-foreground: #0A1E3A;
-  --sidebar-accent: #1B3B8C;
-  --sidebar-accent-foreground: #D4AF37;
-  --sidebar-border: #1B3B8C;
-  --sidebar-ring: #D4AF37;
+  --accent-foreground: #8B6914;
+  --destructive: #B91C1C;
+  --border: #DDD5C2;
+  --input: #DDD5C2;
+  --ring: #8B6914;
+
+  /* Chart colors — all AA on white */
+  --chart-1: #0A2463;   /* navy — 14.3:1 */
+  --chart-2: #8B6914;   /* gold dark — 5.0:1 */
+  --chart-3: #047857;   /* emerald — 5.4:1 */
+  --chart-4: #1E50BC;   /* digital blue — 5.3:1 */
+  --chart-5: #B45309;   /* amber dark — 4.8:1 */
+
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #0A2463;
+  --sidebar-primary: #0A2463;
+  --sidebar-primary-foreground: #FAF8F2;
+  --sidebar-accent: #F3EFE3;
+  --sidebar-accent-foreground: #8B6914;
+  --sidebar-border: #DDD5C2;
+  --sidebar-ring: #8B6914;
 }
 
+/* Dark mode (kept for completeness but NOT used by default) */
 .dark {
   --navy: #0A2463;
   --navy-deep: #061539;
   --navy-light: #1B3B8C;
   --gold: #D4AF37;
-  --gold-light: #F0D77B;
-  --gold-dark: #A8862A;
+  --gold-light: #E8C766;
+  --gold-dark: #8B6914;
   --sovereign: #0A1E3A;
   --digital: #1E50BC;
 
   --background: #061539;
-  --foreground: #FAFAF7;
+  --surface-alt: #0A1E3A;
+  --foreground: #FAF8F2;
+  --text-secondary: #C7CFDD;
+  --text-muted: #9BA8BD;
+
   --card: #0A1E3A;
-  --card-foreground: #FAFAF7;
+  --card-foreground: #FAF8F2;
   --popover: #0A1E3A;
-  --popover-foreground: #FAFAF7;
+  --popover-foreground: #FAF8F2;
   --primary: #D4AF37;
   --primary-foreground: #061539;
   --secondary: #0A2463;
-  --secondary-foreground: #F0D77B;
+  --secondary-foreground: #E8C766;
   --muted: #0A2463;
   --muted-foreground: #B8C2D6;
   --accent: #D4AF37;
   --accent-foreground: #061539;
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 12%);
-  --input: oklch(1 0 0 / 15%);
+  --destructive: #EF4444;
+  --border: rgba(255, 255, 255, 0.12);
+  --input: rgba(255, 255, 255, 0.15);
   --ring: #D4AF37;
   --chart-1: #D4AF37;
   --chart-2: #1E50BC;
-  --chart-3: #F0D77B;
-  --chart-4: #2E8B57;
-  --chart-5: #A8862A;
+  --chart-3: #10B981;
+  --chart-4: #E8C766;
+  --chart-5: #F87171;
   --sidebar: #061539;
-  --sidebar-foreground: #FAFAF7;
+  --sidebar-foreground: #FAF8F2;
   --sidebar-primary: #D4AF37;
   --sidebar-primary-foreground: #061539;
   --sidebar-accent: #0A2463;
   --sidebar-accent-foreground: #D4AF37;
-  --sidebar-border: #1B3B8C;
+  --sidebar-border: rgba(255, 255, 255, 0.1);
   --sidebar-ring: #D4AF37;
 }
 
@@ -148,40 +171,29 @@
   body {
     @apply bg-background text-foreground;
     font-feature-settings: "ss01", "cv01", "cv03";
+    color: var(--foreground);
   }
   html {
     scroll-behavior: smooth;
   }
 }
 
-/* MEDINA Premium Typography */
+/* ═══════════════════════════════════════════════════════════════
+   PREMIUM TYPOGRAPHY & TEXT EFFECTS
+   ═══════════════════════════════════════════════════════════════ */
+
 .font-display {
   font-family: var(--font-display), Georgia, serif;
   letter-spacing: -0.02em;
 }
 
-/* Navy-gold gradient text */
-.text-gold-gradient {
-  background: linear-gradient(135deg, #F0D77B 0%, #D4AF37 50%, #A8862A 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.text-navy-gradient {
-  background: linear-gradient(135deg, #1B3B8C 0%, #0A2463 50%, #061539 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-/* Premium gold shimmer animation */
+/* Gold shimmer for headings — uses dark gold for AA compliance on light */
 @keyframes shimmer {
   0% { background-position: -200% center; }
   100% { background-position: 200% center; }
 }
 .gold-shimmer {
-  background: linear-gradient(90deg, #A8862A 0%, #D4AF37 25%, #F0D77B 50%, #D4AF37 75%, #A8862A 100%);
+  background: linear-gradient(90deg, #8B6914 0%, #B8860B 25%, #D4AF37 50%, #B8860B 75%, #8B6914 100%);
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
@@ -189,83 +201,140 @@
   animation: shimmer 6s linear infinite;
 }
 
-/* Sovereign navy background with depth */
-.bg-sovereign-navy {
+/* Navy gradient text — for premium headings */
+.text-navy-gradient {
+  background: linear-gradient(135deg, #1B3B8C 0%, #0A2463 50%, #061539 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   LIGHT BACKGROUNDS — Premium gradients
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Main hero / feature light background with subtle gold warmth */
+.bg-medina-light {
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(212, 175, 55, 0.08) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 100% 100%, rgba(30, 80, 188, 0.05) 0%, transparent 50%),
+    linear-gradient(180deg, #FAF8F2 0%, #FFFFFF 50%, #FAF8F2 100%);
+}
+
+/* Alternate section — slightly warmer cream */
+.bg-medina-cream {
+  background:
+    radial-gradient(ellipse 60% 40% at 0% 50%, rgba(212, 175, 55, 0.06) 0%, transparent 50%),
+    linear-gradient(180deg, #F6F2E6 0%, #FAF8F2 100%);
+}
+
+/* Premium card surface with depth */
+.bg-surface-premium {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FDFBF5 100%);
+}
+
+/* Navy accent card (for occasional contrast cards — text is white/gold) */
+.bg-navy-accent {
   background:
     radial-gradient(ellipse at top, rgba(27, 59, 140, 0.4) 0%, transparent 60%),
-    radial-gradient(ellipse at bottom right, rgba(212, 175, 55, 0.08) 0%, transparent 50%),
-    linear-gradient(180deg, #061539 0%, #0A1E3A 50%, #061539 100%);
+    linear-gradient(135deg, #0A2463 0%, #061539 100%);
 }
 
-.bg-navy-radial {
-  background:
-    radial-gradient(circle at 30% 20%, rgba(212, 175, 55, 0.12) 0%, transparent 40%),
-    radial-gradient(circle at 70% 80%, rgba(30, 80, 188, 0.15) 0%, transparent 40%),
-    linear-gradient(135deg, #061539 0%, #0A2463 100%);
+/* ═══════════════════════════════════════════════════════════════
+   GLASS EFFECTS — Light theme
+   ═══════════════════════════════════════════════════════════════ */
+
+.glass-light {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  box-shadow: 0 8px 32px rgba(10, 36, 99, 0.06);
 }
 
-/* Gold border glow */
+.glass-light-strong {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(20px) saturate(200%);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  box-shadow: 0 12px 48px rgba(10, 36, 99, 0.1);
+}
+
+/* Navy glass (for chat panel — dark element in light theme) */
+.glass-navy {
+  background: rgba(10, 30, 58, 0.96);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   BORDER GLOWS — Gold accent on light
+   ═══════════════════════════════════════════════════════════════ */
+
 .gold-border-glow {
-  border: 1px solid rgba(212, 175, 55, 0.3);
+  border: 1px solid rgba(212, 175, 55, 0.35);
   box-shadow:
-    0 0 20px rgba(212, 175, 55, 0.1),
-    inset 0 1px 0 rgba(212, 175, 55, 0.15);
+    0 0 0 1px rgba(212, 175, 55, 0.05),
+    0 4px 20px rgba(212, 175, 55, 0.08);
 }
 
 .gold-border-glow-strong {
   border: 1px solid rgba(212, 175, 55, 0.5);
   box-shadow:
-    0 0 40px rgba(212, 175, 55, 0.15),
-    inset 0 1px 0 rgba(212, 175, 55, 0.25);
+    0 0 0 1px rgba(212, 175, 55, 0.1),
+    0 8px 32px rgba(212, 175, 55, 0.15);
 }
 
-/* Glass card on navy */
-.glass-navy {
-  background: rgba(10, 30, 58, 0.6);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(212, 175, 55, 0.15);
+/* Navy border accent */
+.navy-border-accent {
+  border: 1px solid rgba(10, 36, 99, 0.15);
+  box-shadow: 0 4px 20px rgba(10, 36, 99, 0.06);
 }
 
-.glass-light {
-  background: rgba(255, 255, 255, 0.7);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(212, 175, 55, 0.2);
-}
-
-/* Grid pattern background */
-.bg-grid-navy {
-  background-image:
-    linear-gradient(rgba(212, 175, 55, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(212, 175, 55, 0.04) 1px, transparent 1px);
-  background-size: 48px 48px;
-}
+/* ═══════════════════════════════════════════════════════════════
+   PATTERN BACKGROUNDS — Subtle, light
+   ═══════════════════════════════════════════════════════════════ */
 
 .bg-grid-gold {
   background-image:
     linear-gradient(rgba(212, 175, 55, 0.06) 1px, transparent 1px),
     linear-gradient(90deg, rgba(212, 175, 55, 0.06) 1px, transparent 1px);
-  background-size: 32px 32px;
+  background-size: 48px 48px;
 }
 
-/* Dot pattern */
+.bg-grid-navy {
+  background-image:
+    linear-gradient(rgba(10, 36, 99, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(10, 36, 99, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
 .bg-dots-gold {
   background-image: radial-gradient(rgba(212, 175, 55, 0.15) 1px, transparent 1px);
   background-size: 24px 24px;
 }
 
-/* Premium section divider */
+.bg-dots-navy {
+  background-image: radial-gradient(rgba(10, 36, 99, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   DIVIDERS
+   ═══════════════════════════════════════════════════════════════ */
+
 .divider-gold {
   height: 1px;
   background: linear-gradient(90deg, transparent 0%, rgba(212, 175, 55, 0.5) 50%, transparent 100%);
 }
 
-/* Animated underline */
-@keyframes underline-expand {
-  from { width: 0; }
-  to { width: 100%; }
+.divider-navy {
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(10, 36, 99, 0.2) 50%, transparent 100%);
 }
 
-/* Floating animation */
+/* ═══════════════════════════════════════════════════════════════
+   COOL ANIMATIONS
+   ═══════════════════════════════════════════════════════════════ */
+
 @keyframes float {
   0%, 100% { transform: translateY(0px); }
   50% { transform: translateY(-12px); }
@@ -274,16 +343,14 @@
   animation: float 6s ease-in-out infinite;
 }
 
-/* Pulse glow */
-@keyframes pulse-glow {
-  0%, 100% { box-shadow: 0 0 20px rgba(212, 175, 55, 0.2); }
-  50% { box-shadow: 0 0 40px rgba(212, 175, 55, 0.4); }
+@keyframes pulse-glow-gold {
+  0%, 100% { box-shadow: 0 0 20px rgba(212, 175, 55, 0.3); }
+  50% { box-shadow: 0 0 40px rgba(212, 175, 55, 0.5); }
 }
 .animate-pulse-glow {
-  animation: pulse-glow 3s ease-in-out infinite;
+  animation: pulse-glow-gold 3s ease-in-out infinite;
 }
 
-/* Slow spin for decorative elements */
 @keyframes spin-slow {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
@@ -292,25 +359,77 @@
   animation: spin-slow 40s linear infinite;
 }
 
-/* Custom scrollbar */
+@keyframes spin-reverse-slow {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+.animate-spin-reverse-slow {
+  animation: spin-reverse-slow 50s linear infinite;
+}
+
+/* Gradient breathing animation */
+@keyframes gradient-breathe {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+.animate-gradient-breathe {
+  background-size: 200% 200%;
+  animation: gradient-breathe 8s ease-in-out infinite;
+}
+
+/* Fade slide up — for scroll reveals */
+@keyframes fade-slide-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Shine sweep — for buttons on hover */
+@keyframes shine-sweep {
+  0% { transform: translateX(-100%) skewX(-15deg); }
+  100% { transform: translateX(200%) skewX(-15deg); }
+}
+.shine-on-hover {
+  position: relative;
+  overflow: hidden;
+}
+.shine-on-hover::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transform: translateX(-100%) skewX(-15deg);
+  transition: none;
+}
+.shine-on-hover:hover::after {
+  animation: shine-sweep 0.8s ease-out;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   SCROLLBAR — Light theme
+   ═══════════════════════════════════════════════════════════════ */
+
 ::-webkit-scrollbar {
-  width: 10px;
-  height: 10px;
+  width: 12px;
+  height: 12px;
 }
 ::-webkit-scrollbar-track {
-  background: #061539;
+  background: #F3EFE3;
 }
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #D4AF37, #A8862A);
-  border-radius: 5px;
+  background: linear-gradient(180deg, #D4AF37, #8B6914);
+  border-radius: 6px;
+  border: 2px solid #F3EFE3;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, #F0D77B, #D4AF37);
+  background: linear-gradient(180deg, #E8C766, #B8860B);
 }
 
 /* Section scroll offset for sticky nav */
 .scroll-mt-nav {
-  scroll-margin-top: 80px;
+  scroll-margin-top: 84px;
 }
 
 /* Text balance for headings */
@@ -321,4 +440,10 @@
 /* Number tabular */
 .tabular-nums {
   font-variant-numeric: tabular-nums;
+}
+
+/* Focus visible — accessibility */
+:focus-visible {
+  outline: 2px solid var(--gold-dark);
+  outline-offset: 2px;
 }

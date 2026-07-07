@@ -48,10 +48,10 @@ function AnimatedCounter({
 
 export function Impact() {
   return (
-    <section id="impact" className="relative scroll-mt-nav py-24 md:py-32 bg-sovereign-navy overflow-hidden">
+    <section id="impact" className="relative scroll-mt-nav py-24 md:py-32 bg-medina-light overflow-hidden">
       <div className="absolute inset-0 bg-grid-navy opacity-40" />
-      <div className="absolute top-1/3 -left-32 h-96 w-96 rounded-full bg-digital/10 blur-[120px]" />
-      <div className="absolute bottom-1/3 -right-32 h-96 w-96 rounded-full bg-gold/8 blur-[120px]" />
+      <div className="absolute top-1/3 -left-32 h-96 w-96 rounded-full bg-navy/6 blur-[120px]" />
+      <div className="absolute bottom-1/3 -right-32 h-96 w-96 rounded-full bg-gold/10 blur-[120px]" />
 
       <div className="container relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
@@ -59,7 +59,6 @@ export function Impact() {
           title="Angka yang Mentransformasi"
           highlight="Sebuah Bangsa"
           description="Dari investasi strategis hingga dampak ekonomi, dari jangkauan layanan hingga peringkat global — setiap metrik adalah komitmen nyata bagi rakyat Indonesia."
-          variant="dark"
         />
 
         {/* Metrics Grid */}
@@ -71,27 +70,27 @@ export function Impact() {
               whileInView={{ opacity: 1, y: 0, scale: 1 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.5, delay: (i % 5) * 0.08 }}
-              className="group relative rounded-2xl glass-navy p-5 gold-border-glow hover:gold-border-glow-strong transition-all overflow-hidden"
+              className="group relative rounded-2xl bg-white p-5 gold-border-glow hover:gold-border-glow-strong transition-all overflow-hidden shadow-sm"
             >
-              <div className="absolute -top-8 -right-8 h-24 w-24 rounded-full bg-gold/10 blur-2xl opacity-0 group-hover:opacity-100 transition-opacity" />
+              <div className="absolute -top-8 -right-8 h-24 w-24 rounded-full bg-gold/12 blur-2xl opacity-0 group-hover:opacity-100 transition-opacity" />
               <div className="relative">
                 <div className="flex items-center justify-between mb-3">
-                  <div className="h-10 w-10 rounded-lg bg-gold/10 flex items-center justify-center text-gold">
+                  <div className="h-10 w-10 rounded-lg bg-navy/8 flex items-center justify-center text-navy group-hover:bg-navy group-hover:text-gold transition-colors">
                     <Icon name={metric.icon} className="h-5 w-5" />
                   </div>
-                  <span className="text-[10px] font-bold text-gold/50 tabular-nums">
+                  <span className="text-[10px] font-bold text-gold-dark/60 tabular-nums">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                 </div>
-                <div className="font-display text-2xl sm:text-3xl font-bold gold-shimmer leading-none">
+                <div className="font-display text-2xl sm:text-3xl font-bold text-navy leading-none">
                   <AnimatedCounter
                     value={metric.value}
                     prefix={metric.prefix}
                     suffix={metric.suffix}
                   />
                 </div>
-                <div className="mt-2 text-sm font-semibold text-white/90">{metric.label}</div>
-                <div className="text-xs text-white/50 mt-0.5">{metric.desc}</div>
+                <div className="mt-2 text-sm font-semibold text-text-secondary">{metric.label}</div>
+                <div className="text-xs text-text-muted mt-0.5">{metric.desc}</div>
               </div>
             </motion.div>
           ))}
@@ -103,7 +102,7 @@ export function Impact() {
             initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-60px" }}
-            className="font-display text-center text-2xl sm:text-3xl font-bold text-white mb-10"
+            className="font-display text-center text-2xl sm:text-3xl font-bold text-navy mb-10"
           >
             Outcome Nasional <span className="gold-shimmer">2030</span>
           </motion.h3>
@@ -115,14 +114,14 @@ export function Impact() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-60px" }}
                 transition={{ duration: 0.5, delay: i * 0.08 }}
-                className="text-center rounded-2xl border border-gold/20 bg-navy-deep/40 p-6 hover:border-gold/50 transition-all"
+                className="text-center rounded-2xl border border-gold/25 bg-white p-6 hover:border-gold/50 hover:shadow-lg transition-all"
               >
-                <div className="mx-auto h-12 w-12 rounded-xl bg-gradient-to-br from-gold to-gold-dark flex items-center justify-center text-navy-deep mb-3">
+                <div className="mx-auto h-12 w-12 rounded-xl bg-gradient-to-br from-navy to-navy-deep flex items-center justify-center text-gold mb-3 shadow-md shadow-navy/20">
                   <Icon name={outcome.icon} className="h-6 w-6" />
                 </div>
-                <div className="font-display text-3xl sm:text-4xl font-bold gold-shimmer">{outcome.metric}</div>
-                <div className="mt-2 text-sm font-semibold text-white/90 leading-snug">{outcome.label}</div>
-                <div className="text-xs text-white/50 mt-1">{outcome.desc}</div>
+                <div className="font-display text-3xl sm:text-4xl font-bold text-navy">{outcome.metric}</div>
+                <div className="mt-2 text-sm font-semibold text-text-secondary leading-snug">{outcome.label}</div>
+                <div className="text-xs text-text-muted mt-1">{outcome.desc}</div>
               </motion.div>
             ))}
           </div>

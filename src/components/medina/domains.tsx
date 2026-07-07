@@ -10,7 +10,6 @@ import { cn } from "@/lib/utils";
 
 export function DomainsExplorer() {
   const [search, setSearch] = useState("");
-  const [activeDomain, setActiveDomain] = useState<number | null>(null);
   const [expandedDomain, setExpandedDomain] = useState<number | null>(null);
 
   const filteredDomains = useMemo(() => {
@@ -37,8 +36,8 @@ export function DomainsExplorer() {
   const totalDocs = DOMAINS.reduce((sum, d) => sum + d.pgaDocs.length, 0);
 
   return (
-    <section id="domains" className="relative scroll-mt-nav py-24 md:py-32 bg-background overflow-hidden">
-      <div className="absolute inset-0 bg-dots-gold opacity-30" />
+    <section id="domains" className="relative scroll-mt-nav py-24 md:py-32 bg-medina-cream overflow-hidden">
+      <div className="absolute inset-0 bg-dots-navy opacity-40" />
 
       <div className="container relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
@@ -55,19 +54,19 @@ export function DomainsExplorer() {
           viewport={{ once: true, margin: "-60px" }}
           className="mt-10 flex flex-wrap items-center justify-center gap-4 sm:gap-8"
         >
-          <div className="flex items-center gap-2 rounded-full border border-navy/15 bg-card px-5 py-2">
+          <div className="flex items-center gap-2 rounded-full border border-navy/15 bg-white px-5 py-2 shadow-sm">
             <Layers className="h-4 w-4 text-gold-dark" />
             <span className="font-display font-bold text-navy text-lg">20</span>
-            <span className="text-sm text-navy/60">Domain</span>
+            <span className="text-sm text-text-secondary">Domain</span>
           </div>
-          <div className="flex items-center gap-2 rounded-full border border-navy/15 bg-card px-5 py-2">
+          <div className="flex items-center gap-2 rounded-full border border-navy/15 bg-white px-5 py-2 shadow-sm">
             <FileText className="h-4 w-4 text-gold-dark" />
             <span className="font-display font-bold text-navy text-lg">{totalDocs}</span>
-            <span className="text-sm text-navy/60">Dokumen PGA</span>
+            <span className="text-sm text-text-secondary">Dokumen PGA</span>
           </div>
-          <div className="flex items-center gap-2 rounded-full border border-navy/15 bg-card px-5 py-2">
+          <div className="flex items-center gap-2 rounded-full border border-gold/30 bg-gold/10 px-5 py-2">
             <span className="text-gold-dark">●</span>
-            <span className="text-sm text-navy/60">Status Final — Ready for Implementation</span>
+            <span className="text-sm font-semibold text-gold-dark">Status Final — Ready for Implementation</span>
           </div>
         </motion.div>
 
@@ -80,25 +79,25 @@ export function DomainsExplorer() {
           className="mt-8 max-w-2xl mx-auto"
         >
           <div className="relative">
-            <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 text-navy/40" />
+            <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 text-text-muted" />
             <input
               type="text"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Cari domain, dokumen PGA, atau owner..."
-              className="w-full rounded-full border border-navy/15 bg-card pl-12 pr-12 py-3.5 text-sm text-navy placeholder:text-navy/40 focus:outline-none focus:ring-2 focus:ring-gold/40 focus:border-gold/40 shadow-sm"
+              className="w-full rounded-full border border-navy/15 bg-white pl-12 pr-12 py-3.5 text-sm text-navy placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-gold/40 focus:border-gold/40 shadow-sm"
             />
             {search && (
               <button
                 onClick={() => setSearch("")}
-                className="absolute right-4 top-1/2 -translate-y-1/2 text-navy/40 hover:text-navy"
+                className="absolute right-4 top-1/2 -translate-y-1/2 text-text-muted hover:text-navy"
               >
                 <X className="h-5 w-5" />
               </button>
             )}
           </div>
           {search && (
-            <p className="mt-3 text-center text-xs text-navy/50">
+            <p className="mt-3 text-center text-xs text-text-muted">
               Menampilkan {filteredDomains.length} domain ·{" "}
               {filteredDomains.reduce((s, d) => s + d.pgaDocs.length, 0)} dokumen PGA
             </p>
@@ -124,7 +123,7 @@ export function DomainsExplorer() {
         {filteredDomains.length === 0 && (
           <div className="text-center py-20">
             <div className="text-4xl mb-4">🔍</div>
-            <p className="text-navy/60">Tidak ada hasil untuk &ldquo;{search}&rdquo;</p>
+            <p className="text-text-secondary">Tidak ada hasil untuk &ldquo;{search}&rdquo;</p>
             <button
               onClick={() => setSearch("")}
               className="mt-4 text-sm font-semibold text-gold-dark hover:underline"
@@ -158,7 +157,7 @@ function DomainCard({
       viewport={{ once: true, margin: "-40px" }}
       transition={{ duration: 0.4, delay: (index % 4) * 0.06 }}
       className={cn(
-        "group relative rounded-2xl border bg-card overflow-hidden transition-all",
+        "group relative rounded-2xl border bg-white overflow-hidden transition-all shadow-sm",
         isExpanded
           ? "border-gold/50 shadow-2xl shadow-navy/10 sm:col-span-2 lg:col-span-3 xl:col-span-4"
           : "border-navy/10 hover:border-gold/40 hover:shadow-xl hover:shadow-navy/5"
@@ -182,15 +181,15 @@ function DomainCard({
               </h3>
               <ChevronDown
                 className={cn(
-                  "h-4 w-4 text-navy/40 transition-transform flex-shrink-0",
+                  "h-4 w-4 text-text-muted transition-transform flex-shrink-0",
                   isExpanded && "rotate-180 text-gold-dark"
                 )}
               />
             </div>
-            <p className="text-xs text-navy/55 mt-0.5">{domain.nameId}</p>
-            <p className="text-[11px] text-navy/50 mt-2 leading-relaxed line-clamp-2">{domain.tagline}</p>
+            <p className="text-xs text-text-secondary mt-0.5">{domain.nameId}</p>
+            <p className="text-[11px] text-text-muted mt-2 leading-relaxed line-clamp-2">{domain.tagline}</p>
             <div className="mt-3 flex items-center gap-3 text-[10px]">
-              <span className="rounded-full bg-navy/8 px-2 py-0.5 font-semibold text-navy/70">
+              <span className="rounded-full bg-navy/8 px-2 py-0.5 font-semibold text-navy">
                 {domain.range}
               </span>
               <span className="rounded-full bg-gold/15 px-2 py-0.5 font-semibold text-gold-dark">
@@ -220,25 +219,25 @@ function DomainCard({
                     initial={{ opacity: 0, y: 10 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: docIdx * 0.03 }}
-                    className="group/doc rounded-xl border border-navy/8 bg-secondary/50 p-4 hover:border-gold/40 hover:bg-gold/5 transition-all"
+                    className="group/doc rounded-xl border border-navy/8 bg-surface-alt p-4 hover:border-gold/40 hover:bg-gold/5 transition-all"
                   >
                     <div className="flex items-center justify-between mb-2">
                       <span className="inline-flex items-center gap-1.5 rounded-md bg-navy px-2 py-0.5 text-[10px] font-bold text-gold">
                         <FileText className="h-3 w-3" />
                         {doc.id}
                       </span>
-                      <span className="text-[9px] font-bold text-navy/30 tabular-nums">
+                      <span className="text-[9px] font-bold text-text-muted tabular-nums">
                         {String(docIdx + 1).padStart(2, "0")}
                       </span>
                     </div>
                     <h4 className="text-sm font-semibold text-navy leading-snug mb-1">
                       <Highlight text={doc.title} query={searchQuery} />
                     </h4>
-                    <p className="text-[11px] text-navy/55 leading-relaxed mb-2">
+                    <p className="text-[11px] text-text-secondary leading-relaxed mb-2">
                       {doc.titleId}
                     </p>
                     <div className="flex items-center gap-1 pt-2 border-t border-navy/8">
-                      <span className="text-[9px] uppercase tracking-wider text-navy/40">Owner:</span>
+                      <span className="text-[9px] uppercase tracking-wider text-text-muted font-semibold">Owner:</span>
                       <span className="text-[10px] font-medium text-gold-dark">{doc.owner}</span>
                     </div>
                   </motion.div>

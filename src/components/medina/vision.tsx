@@ -8,9 +8,9 @@ import { Icon } from "./icon";
 
 export function Vision() {
   return (
-    <section id="vision" className="relative scroll-mt-nav py-24 md:py-32 bg-background overflow-hidden">
-      {/* Subtle background pattern */}
-      <div className="absolute inset-0 bg-dots-gold opacity-40" />
+    <section id="vision" className="relative scroll-mt-nav py-24 md:py-32 bg-medina-cream overflow-hidden">
+      {/* Subtle pattern */}
+      <div className="absolute inset-0 bg-dots-navy opacity-40" />
       <div className="absolute top-0 left-1/2 -translate-x-1/2 h-px w-2/3 divider-gold" />
 
       <div className="container relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -22,7 +22,7 @@ export function Vision() {
           description="MEDINA CAPITAL menghubungkan pemerintah, swasta, akademisi, dan masyarakat dalam satu platform kolaborasi nasional — memtransformasi 514 kabupaten/kota menjadi smart city melalui INA GOV Super App."
         />
 
-        {/* Vision Card */}
+        {/* Vision Card — Navy accent card with white/gold text (AA compliant) */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -30,17 +30,17 @@ export function Vision() {
           transition={{ duration: 0.6 }}
           className="mt-14 relative"
         >
-          <div className="relative rounded-3xl bg-sovereign-navy overflow-hidden gold-border-glow-strong">
-            <div className="absolute inset-0 bg-grid-navy opacity-50" />
-            <div className="absolute -top-24 -right-24 h-72 w-72 rounded-full bg-gold/10 blur-3xl" />
+          <div className="relative rounded-3xl bg-navy-accent overflow-hidden gold-border-glow-strong">
+            <div className="absolute inset-0 bg-grid-gold opacity-20" />
+            <div className="absolute -top-24 -right-24 h-72 w-72 rounded-full bg-gold/20 blur-3xl" />
             <div className="relative p-8 md:p-12 lg:p-16">
-              <Quote className="h-10 w-10 text-gold/50 mb-6" />
+              <Quote className="h-10 w-10 text-gold mb-6" />
               <p className="font-display text-2xl sm:text-3xl md:text-4xl font-medium text-white leading-relaxed text-balance">
                 {MEDINA_BRAND.vision}
               </p>
               <div className="mt-8 flex items-center gap-3">
-                <div className="h-px flex-1 bg-gradient-to-r from-gold/50 to-transparent" />
-                <span className="text-sm font-semibold text-gold uppercase tracking-wider">
+                <div className="h-px flex-1 bg-gradient-to-r from-gold/60 to-transparent" />
+                <span className="text-sm font-bold text-gold uppercase tracking-wider">
                   Visi MEDINA CAPITAL 2030
                 </span>
               </div>
@@ -59,9 +59,9 @@ export function Vision() {
           {MEDINA_BRAND.positioning.map((role, i) => (
             <div
               key={role}
-              className="rounded-xl border border-navy/10 bg-card p-4 text-center hover:border-gold/40 hover:shadow-lg hover:shadow-gold/5 transition-all"
+              className="rounded-xl border border-navy/10 bg-white p-4 text-center hover:border-gold/50 hover:shadow-lg hover:shadow-gold/5 transition-all"
             >
-              <div className="font-display text-xs font-bold text-gold uppercase tracking-wider mb-1">
+              <div className="font-display text-xs font-bold text-gold-dark uppercase tracking-wider mb-1">
                 0{i + 1}
               </div>
               <div className="text-sm font-semibold text-navy leading-snug">{role}</div>
@@ -86,21 +86,21 @@ export function Vision() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-60px" }}
                 transition={{ duration: 0.5, delay: (i % 3) * 0.08 }}
-                className="group relative rounded-2xl border border-navy/10 bg-card p-6 hover:border-gold/50 hover:shadow-xl hover:shadow-navy/5 transition-all overflow-hidden"
+                className="group relative rounded-2xl border border-navy/10 bg-white p-6 hover:border-gold/50 hover:shadow-xl hover:shadow-navy/5 transition-all overflow-hidden"
               >
-                <div className="absolute -top-12 -right-12 h-32 w-32 rounded-full bg-gold/5 blur-2xl group-hover:bg-gold/10 transition-colors" />
+                <div className="absolute -top-12 -right-12 h-32 w-32 rounded-full bg-gold/8 blur-2xl group-hover:bg-gold/15 transition-colors" />
                 <div className="relative flex items-start gap-4">
-                  <div className="flex-shrink-0 h-12 w-12 rounded-xl bg-gradient-to-br from-navy to-navy-deep flex items-center justify-center text-gold group-hover:scale-110 transition-transform">
+                  <div className="flex-shrink-0 h-12 w-12 rounded-xl bg-gradient-to-br from-navy to-navy-deep flex items-center justify-center text-gold group-hover:scale-110 transition-transform shadow-md shadow-navy/20">
                     <Icon name={value.icon} className="h-6 w-6" />
                   </div>
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2 mb-1">
-                      <span className="text-[10px] font-bold text-gold/70 tabular-nums">
+                      <span className="text-[10px] font-bold text-gold-dark tabular-nums">
                         {String(i + 1).padStart(2, "0")}
                       </span>
                       <h3 className="font-display font-bold text-navy text-lg tracking-wide">{value.name}</h3>
                     </div>
-                    <p className="text-sm text-navy/65 leading-relaxed">{value.desc}</p>
+                    <p className="text-sm text-text-secondary leading-relaxed">{value.desc}</p>
                   </div>
                 </div>
               </motion.div>
@@ -116,12 +116,12 @@ export function Vision() {
           transition={{ duration: 0.6 }}
           className="mt-16 flex flex-col items-center text-center"
         >
-          <p className="text-lg text-navy/70 italic font-display max-w-2xl">
+          <p className="text-lg text-text-secondary italic font-display max-w-2xl">
             &ldquo;{MEDINA_BRAND.globalMission}&rdquo;
           </p>
           <button
             onClick={() => document.querySelector("#impact")?.scrollIntoView({ behavior: "smooth" })}
-            className="group mt-6 inline-flex items-center gap-2 text-sm font-semibold text-navy hover:text-gold-dark transition-colors"
+            className="group mt-6 inline-flex items-center gap-2 text-sm font-bold text-navy hover:text-gold-dark transition-colors"
           >
             Lihat Dampak Nasional yang Ditargetkan
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

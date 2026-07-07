@@ -9,7 +9,7 @@ interface SectionHeaderProps {
   highlight?: string;
   description?: string;
   align?: "left" | "center";
-  variant?: "dark" | "light";
+  variant?: "light" | "navy";
   className?: string;
 }
 
@@ -22,7 +22,7 @@ export function SectionHeader({
   variant = "light",
   className,
 }: SectionHeaderProps) {
-  const isDark = variant === "dark";
+  const isNavy = variant === "navy";
   return (
     <div
       className={cn(
@@ -37,10 +37,10 @@ export function SectionHeader({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
           className={cn(
-            "inline-flex items-center gap-2 rounded-full border px-3.5 py-1 text-xs font-semibold uppercase tracking-wider mb-4",
-            isDark
-              ? "border-gold/30 bg-gold/10 text-gold"
-              : "border-navy/20 bg-navy/5 text-navy"
+            "inline-flex items-center gap-2 rounded-full border px-3.5 py-1 text-xs font-bold uppercase tracking-wider mb-4",
+            isNavy
+              ? "border-gold/40 bg-gold/10 text-gold-light"
+              : "border-gold/40 bg-gold/10 text-gold-dark"
           )}
         >
           <span className="h-1.5 w-1.5 rounded-full bg-current" />
@@ -54,7 +54,7 @@ export function SectionHeader({
         transition={{ duration: 0.5, delay: 0.05 }}
         className={cn(
           "font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-balance",
-          isDark ? "text-white" : "text-navy"
+          isNavy ? "text-white" : "text-navy"
         )}
       >
         {title} {highlight && <span className="gold-shimmer">{highlight}</span>}
@@ -67,7 +67,7 @@ export function SectionHeader({
           transition={{ duration: 0.5, delay: 0.15 }}
           className={cn(
             "mt-4 text-base sm:text-lg leading-relaxed text-balance",
-            isDark ? "text-white/70" : "text-navy/65"
+            isNavy ? "text-white/80" : "text-text-secondary"
           )}
         >
           {description}

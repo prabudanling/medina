@@ -7,9 +7,12 @@ interface LogoProps {
   variant?: "navy" | "gold" | "light";
 }
 
-export function MedinaLogo({ className, size = 40, showText = true, variant = "light" }: LogoProps) {
-  const textColor = variant === "gold" ? "text-gold" : variant === "navy" ? "text-navy" : "text-white";
-  const subColor = variant === "gold" ? "text-gold/70" : variant === "navy" ? "text-navy/70" : "text-white/60";
+export function MedinaLogo({ className, size = 40, showText = true, variant = "navy" }: LogoProps) {
+  // "light" = for use on dark backgrounds (white text)
+  // "navy" = for use on light backgrounds (navy text — default)
+  // "gold" = gold text (for special accents)
+  const textColor = variant === "gold" ? "text-gold-dark" : variant === "light" ? "text-white" : "text-navy";
+  const subColor = variant === "gold" ? "text-gold-dark/70" : variant === "light" ? "text-white/60" : "text-text-secondary";
 
   return (
     <div className={cn("flex items-center gap-3", className)}>

@@ -16,8 +16,8 @@ const COMPARISON_ROWS = [
 
 export function Benchmarking() {
   return (
-    <section id="benchmarking" className="relative scroll-mt-nav py-24 md:py-32 bg-background overflow-hidden">
-      <div className="absolute inset-0 bg-dots-gold opacity-30" />
+    <section id="benchmarking" className="relative scroll-mt-nav py-24 md:py-32 bg-medina-cream overflow-hidden">
+      <div className="absolute inset-0 bg-dots-navy opacity-40" />
 
       <div className="container relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
@@ -33,12 +33,12 @@ export function Benchmarking() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.6 }}
-          className="mt-14 overflow-hidden rounded-2xl border border-navy/10 bg-card shadow-2xl shadow-navy/5"
+          className="mt-14 overflow-hidden rounded-2xl border border-navy/10 bg-white shadow-2xl shadow-navy/8"
         >
           {/* Header row with countries */}
           <div className="grid grid-cols-5 gap-px bg-navy/10">
             <div className="bg-navy p-4 sm:p-5">
-              <div className="text-[10px] font-bold uppercase tracking-wider text-gold/70">
+              <div className="text-[10px] font-bold uppercase tracking-wider text-gold">
                 Komparator
               </div>
             </div>
@@ -58,10 +58,10 @@ export function Benchmarking() {
                 <div className={`font-display font-bold text-sm sm:text-base ${country.highlight ? "text-gold" : "text-white"}`}>
                   {country.name}
                 </div>
-                <div className="text-[10px] text-white/50 mt-0.5 hidden sm:block">{country.fullName}</div>
+                <div className="text-[10px] text-white/60 mt-0.5 hidden sm:block">{country.fullName}</div>
                 {country.highlight && (
-                  <div className="mt-2 inline-flex items-center gap-1 rounded-full bg-gold/15 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-gold">
-                    <Star className="h-2.5 w-2.5 fill-gold" />
+                  <div className="mt-2 inline-flex items-center gap-1 rounded-full bg-gold/20 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-gold">
+                    <Star className="h-2.5 w-2.5 fill-gold text-gold" />
                     MEDINA
                   </div>
                 )}
@@ -71,18 +71,18 @@ export function Benchmarking() {
 
           {/* Fund row */}
           <div className="grid grid-cols-5 gap-px bg-navy/10">
-            <div className="bg-secondary p-4 text-xs font-semibold text-navy/70 uppercase tracking-wide">
+            <div className="bg-surface-alt p-4 text-xs font-semibold text-navy uppercase tracking-wide">
               Sovereign Fund
             </div>
             {BENCHMARKING.countries.map((country) => (
               <div
                 key={country.name}
-                className={`p-4 ${country.highlight ? "bg-gold/5" : "bg-card"}`}
+                className={`p-4 ${country.highlight ? "bg-gold/8" : "bg-white"}`}
               >
                 <div className={`font-semibold text-sm ${country.highlight ? "text-gold-dark" : "text-navy"}`}>
                   {country.fund}
                 </div>
-                <div className="text-[10px] text-navy/50 mt-0.5">{country.fundType}</div>
+                <div className="text-[10px] text-text-muted mt-0.5">{country.fundType}</div>
               </div>
             ))}
           </div>
@@ -90,9 +90,9 @@ export function Benchmarking() {
           {/* Comparison rows */}
           {COMPARISON_ROWS.map((row, rowIdx) => (
             <div key={row.key} className="grid grid-cols-5 gap-px bg-navy/10">
-              <div className={`p-4 flex items-center gap-2 ${rowIdx % 2 === 0 ? "bg-secondary" : "bg-secondary/60"}`}>
+              <div className={`p-4 flex items-center gap-2 ${rowIdx % 2 === 0 ? "bg-surface-alt" : "bg-surface-alt/60"}`}>
                 <span className="text-base">{row.icon}</span>
-                <span className="text-xs sm:text-sm font-semibold text-navy/80">{row.label}</span>
+                <span className="text-xs sm:text-sm font-semibold text-navy">{row.label}</span>
               </div>
               {BENCHMARKING.countries.map((country) => {
                 const val = (country.initiatives as Record<string, string>)[row.key];
@@ -101,18 +101,18 @@ export function Benchmarking() {
                     key={country.name}
                     className={`p-4 ${
                       country.highlight
-                        ? "bg-gradient-to-br from-gold/8 to-gold/3 border-l-2 border-gold/40"
-                        : "bg-card"
+                        ? "bg-gradient-to-br from-gold/10 to-gold/3 border-l-2 border-gold/50"
+                        : "bg-white"
                     }`}
                   >
                     {row.key === "edge" ? (
-                      <div className={`text-[11px] sm:text-xs leading-relaxed ${country.highlight ? "text-navy font-medium" : "text-navy/65"}`}>
+                      <div className={`text-[11px] sm:text-xs leading-relaxed ${country.highlight ? "text-navy font-medium" : "text-text-secondary"}`}>
                         {val}
                       </div>
                     ) : (
                       <div className="flex items-start gap-1.5">
                         <Check className={`h-3.5 w-3.5 mt-0.5 flex-shrink-0 ${country.highlight ? "text-gold-dark" : "text-emerald-600"}`} />
-                        <span className={`text-[11px] sm:text-xs leading-snug ${country.highlight ? "text-navy font-semibold" : "text-navy/70"}`}>
+                        <span className={`text-[11px] sm:text-xs leading-snug ${country.highlight ? "text-navy font-semibold" : "text-text-secondary"}`}>
                           {val}
                         </span>
                       </div>
@@ -124,15 +124,17 @@ export function Benchmarking() {
           ))}
         </motion.div>
 
-        {/* Positioning statement */}
+        {/* Positioning statement — Navy accent card */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-60px" }}
           transition={{ duration: 0.6, delay: 0.15 }}
-          className="mt-10 rounded-2xl bg-sovereign-navy p-8 md:p-10 gold-border-glow text-center"
+          className="mt-10 rounded-2xl bg-navy-accent p-8 md:p-10 gold-border-glow-strong text-center overflow-hidden relative"
         >
-          <p className="font-display text-xl sm:text-2xl md:text-3xl text-white font-medium leading-relaxed text-balance">
+          <div className="absolute inset-0 bg-grid-gold opacity-15" />
+          <div className="absolute -top-20 left-1/2 -translate-x-1/2 h-40 w-80 rounded-full bg-gold/15 blur-3xl" />
+          <p className="relative font-display text-xl sm:text-2xl md:text-3xl text-white font-medium leading-relaxed text-balance">
             &ldquo;MEDINA CAPITAL bukan sekadar mengikuti benchmark global —{" "}
             <span className="gold-shimmer">kami menetapkan standar baru</span> untuk ekosistem
             digital berdaulat di Asia.&rdquo;
