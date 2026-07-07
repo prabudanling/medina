@@ -891,11 +891,13 @@ export const IMPACT_OUTCOMES = [
 export const NAV_LINKS = [
   { href: "#vision", label: "Visi" },
   { href: "#impact", label: "Dampak" },
-  { href: "#benchmarking", label: "Benchmarking" },
-  { href: "#ecosystem", label: "Ekosistem" },
+  { href: "#command-center", label: "Command Center" },
+  { href: "#giga-projects", label: "Giga Projects" },
+  { href: "#sovereignty", label: "Kedaulatan" },
+  { href: "#best-practices", label: "Global Best" },
   { href: "#domains", label: "20 Domain" },
-  { href: "#organization", label: "Organisasi" },
   { href: "#roadmap", label: "Roadmap" },
+  { href: "#future", label: "Future 2045" },
   { href: "#investment", label: "Investasi" },
   { href: "#partnership", label: "Partnership" },
 ];
